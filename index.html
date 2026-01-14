@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dianna Grantham | Licensed Clinical Professional Counselor</title>
+<meta name="description" content="Licensed Clinical Professional Counselor in Billings, MT. Specializing in addiction, depression, and anxiety via secure telehealth.">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/ScrollTrigger.min.js"></script>
+<!-- Lenis Smooth Scroll -->
+<script src="https://unpkg.com/@studio-freight/lenis@1.0.33/dist/lenis.min.js"></script>
+<link rel="stylesheet" href="style.css">
+<link rel="script" href="script.js">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700;900&display=swap">
+</head>
+<body class="antialiased font-light relative bg-[#Fdfdfc] text-stone-600">
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 glass-nav border-b border-stone-100/50 transition-all duration-300" id="navbar">
+        <div class="flex h-24 max-w-7xl mx-auto px-6 items-center justify-between">
+            <a href="#" class="flex items-center gap-3 group interactable">
+                <div class="w-10 h-10 bg-stone-900 text-stone-50 flex items-center justify-center font-serif text-lg italic rounded-sm shadow-md transition-all duration-500 group-hover:bg-[#6172A8] group-hover:scale-110">
+                    DG
+                </div>
+                <div class="flex flex-col">
+                    <span class="text-sm font-serif font-bold tracking-wide text-stone-900 uppercase group-hover:text-[#6172A8] transition-colors">Dianna Grantham</span>
+                    <span class="text-[10px] tracking-widest text-stone-500 uppercase">LCPC, LAC</span>
+                </div>
+            </a>
+            
+            <!-- Desktop Links -->
+            <div class="hidden md:flex items-center gap-10">
+                <a href="#welcome" class="nav-link text-xs font-medium tracking-widest uppercase text-stone-600 hover:text-stone-900 interactable">Welcome</a>
+                <a href="#services" class="nav-link text-xs font-medium tracking-widest uppercase text-stone-600 hover:text-stone-900 interactable">Services</a>
+                <a href="#rates" class="nav-link text-xs font-medium tracking-widest uppercase text-stone-600 hover:text-stone-900 interactable">Rates</a>
+                <a href="#about" class="nav-link text-xs font-medium tracking-widest uppercase text-stone-600 hover:text-stone-900 interactable">About</a>
+                <a href="#topics" class="nav-link text-xs font-medium tracking-widest uppercase text-stone-600 hover:text-stone-900 interactable">Hot Topics</a>
+                <a href="#contact" class="btn-magnetic px-8 py-3 text-xs font-bold tracking-widest uppercase border border-stone-900 text-stone-900 rounded-sm interactable">
+                    Book Consultation
+                </a>
+            </div>
+
+            <!-- Mobile Menu Icon -->
+            <button class="md:hidden text-stone-900 p-2 hover:bg-stone-100 rounded-full transition-colors interactable" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+                <iconify-icon icon="lucide:menu" width="24"></iconify-icon>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden absolute top-24 left-0 w-full bg-[#Fdfdfc] border-b border-stone-200 p-6 flex flex-col gap-6 text-center shadow-xl">
+            <a href="#welcome" class="text-sm font-bold uppercase tracking-widest text-stone-800">Welcome</a>
+            <a href="#services" class="text-sm font-bold uppercase tracking-widest text-stone-800">Services</a>
+            <a href="#rates" class="text-sm font-bold uppercase tracking-widest text-stone-800">Rates</a>
+            <a href="#about" class="text-sm font-bold uppercase tracking-widest text-stone-800">About</a>
+            <a href="#topics" class="text-sm font-bold uppercase tracking-widest text-stone-800">Hot Topics</a>
+            <a href="#contact" class="block w-full py-4 bg-stone-900 text-white uppercase text-xs font-bold tracking-widest">Book Consultation</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex flex-col px-6 bg-stone-50 overflow-hidden">
+        <!-- Background Video without Parallax or Overlay -->
+        <div class="absolute inset-0 z-0">
+            <video class="w-full h-full object-cover" autoplay loop muted playsinline>
+                <source src="images/mountain.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <!-- Main Content (Centered Vertically) -->
+        <div class="max-w-7xl mx-auto relative z-10 w-full flex-grow flex flex-col justify-center pt-32 pb-12">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-8">
+                    <div class="text-reveal-wrapper">
+                        <div class="text-reveal inline-block border-b border-[#6172A8]/50 pb-1">
+                            <span class="text-xs font-bold tracking-[0.2em] text-[#6172A8] uppercase">Licensed Clinical Professional Counselor</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Grouped Heading Lines to reduce gap -->
+                    <div>
+                        <div class="text-reveal-wrapper">
+                            <h1 class="text-reveal text-6xl md:text-8xl font-serif text-stone-900 leading-none mb-0 pb-1">
+                                Move forward
+                            </h1>
+                        </div>
+                        <div class="text-reveal-wrapper">
+                            <h1 class="text-reveal text-6xl md:text-8xl font-serif italic text-stone-500 leading-none pt-1">
+                                with confidence.
+                            </h1>
+                        </div>
+                    </div>
+                    
+                    <div class="text-reveal-wrapper">
+                        <p class="text-reveal text-lg text-stone-600 max-w-lg leading-relaxed font-light mt-2">
+                            Addiction, depression, and anxiety can be managed. While we can’t change the past, we can work together to resolve current challenges.
+                        </p>
+                    </div>
+
+                    <div class="flex flex-col pt-6 text-reveal-wrapper">
+                        <div class="text-reveal flex flex-col sm:flex-row gap-4 w-full">
+                            <!-- Smaller buttons on mobile, stacked -->
+                            <a href="#contact" class="btn-magnetic px-8 py-3 lg:px-10 lg:py-4 bg-stone-900 text-white text-xs font-bold tracking-widest uppercase hover:shadow-2xl hover:shadow-stone-900/30 text-center transition-shadow border border-stone-900 interactable">
+                                Start Your Journey
+                            </a>
+                            <a href="#services" class="btn-magnetic px-8 py-3 lg:px-10 lg:py-4 border border-stone-400 text-stone-900 text-xs font-bold tracking-widest uppercase hover:border-stone-900 text-center bg-transparent interactable">
+                                Explore Services
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating Info Bar (Responsive: Stacked on Mobile, Row on Desktop) -->
+        <div class="block relative z-20 w-full max-w-7xl mx-auto pb-12 lg:pb-12">
+            <div class="flex flex-col lg:flex-row bg-white/95 backdrop-blur-md w-full lg:w-fit border-[#6172A8] border-t-4 p-8 shadow-2xl items-center gap-6 lg:gap-12 transform hover:-translate-y-2 transition-transform duration-500 rounded-sm">
+                
+                <div class="flex flex-col lg:flex-row gap-6 lg:gap-12 divide-y lg:divide-y-0 lg:divide-x divide-stone-200 w-full lg:w-auto text-center lg:text-left">
+                    <div class="px-2 pt-4 lg:pt-0">
+                        <span class="block text-[10px] uppercase tracking-widest text-stone-400 mb-1">Availability</span>
+                        <span class="block font-serif text-lg text-stone-900">Accepting New Clients</span>
+                    </div>
+                    <div class="px-0 lg:px-8 pt-4 lg:pt-0">
+                        <span class="block text-[10px] uppercase tracking-widest text-stone-400 mb-1">Format</span>
+                        <span class="block font-serif text-lg text-stone-900">Telehealth Only</span>
+                    </div>
+                </div>
+
+                <a href="#contact" class="group flex items-center gap-3 text-[#6172A8] text-xs font-bold uppercase tracking-widest cursor-pointer interactable mt-2 lg:mt-0">
+                    <span>Free 15-min Consultation</span>
+                    <span class="bg-[#6172A8]/10 p-2 rounded-full group-hover:bg-[#6172A8] group-hover:text-white transition-all duration-300">
+                        <iconify-icon icon="lucide:arrow-right"></iconify-icon>
+                    </span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Welcome Section -->
+    <section id="welcome" class="py-32 px-6 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-12 gap-20 items-center">
+                <div class="md:col-span-5 relative group">
+                    <div class="aspect-[3/4] bg-stone-100 relative overflow-hidden reveal-image">
+                         <img src="images/photo-1.avif" alt="Serene Office" class="w-full h-full object-cover scale-100 group-hover:scale-110 transition-transform duration-[1.5s]">
+                         <div class="absolute inset-0 border-[12px] border-white/90"></div>
+                    </div>
+                    <div class="absolute -bottom-10 -right-10 w-40 h-40 bg-stone-900 text-white p-6 flex flex-col justify-center items-center text-center z-10 shadow-2xl parallax-element" data-speed="0.1">
+                        <span class="block text-4xl font-serif italic"><span class="counter" data-target="40">0</span>+</span>
+                        <span class="block text-[10px] uppercase tracking-widest mt-2 opacity-80">Years Exp.</span>
+                    </div>
+                </div>
+                <div class="md:col-span-7 space-y-10">
+                    <div class="text-reveal-wrapper">
+                        <span class="text-[#6172A8] text-xs font-bold tracking-[0.2em] uppercase block mb-2 text-reveal">Welcome</span>
+                    </div>
+                    <div class="text-reveal-wrapper">
+                        <h2 class="text-5xl font-serif text-stone-900 leading-tight text-reveal">One step closer to <span class="italic text-stone-400">empowering</span> yourself.</h2>
+                    </div>
+                    
+                    <div class="prose prose-stone prose-lg text-stone-600 font-light leading-relaxed">
+                        <p class="mb-6">
+                            Welcome to this site. I offer secure online Telehealth counseling from the convenience of your home. As a dually licensed Clinical Professional Counselor (LCPC) and Licensed Addiction Counselor (LAC), my goal is to help you understand that addiction, depression, and anxiety can be successfully managed.
+                        </p>
+                        <p class="mb-6 border-l-2 border-[#6172A8] pl-6 italic text-stone-500">
+                            "While we can’t change the past, we can work together to better understand and resolve current challenges."
+                        </p>
+                        <p>
+                            I provide a safe, confidential space where we identify long-standing behavior patterns and negative perceptions that may be holding you back from a more fulfilling and meaningful life.
+                        </p>
+                    </div>
+                    
+                    <div class="pt-6 flex items-center gap-6">
+                        <div class="h-px w-16 bg-stone-300"></div>
+                        <span class="font-serif text-2xl italic text-stone-900">Dianna Grantham</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section id="services" class="py-32 px-6 bg-stone-50 border-t border-stone-200">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-20 max-w-3xl mx-auto">
+                <span class="text-stone-400 text-xs font-bold tracking-[0.2em] uppercase mb-4 block">Our Expertise</span>
+                <h2 class="text-4xl md:text-5xl font-serif text-stone-900 mb-6">Services & Specialties</h2>
+                <p class="text-stone-500 font-light text-lg">Treatment is individualized and tailored to your needs through a secure online telehealth platform.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-px bg-stone-200 border border-stone-200 service-grid">
+                <!-- Evaluations -->
+                <div class="bg-white p-12 hover:bg-stone-50 group relative overflow-hidden service-card cursor-default interactable">
+                    <div class="absolute top-0 left-0 w-1 h-0 bg-[#6172A8] group-hover:h-full transition-all duration-700 ease-in-out"></div>
+                    <iconify-icon icon="lucide:flask-conical" width="32" class="text-stone-300 mb-8 group-hover:text-[#6172A8] transition-colors duration-500"></iconify-icon>
+                    <h3 class="font-serif text-2xl text-stone-900 mb-4">Evaluations</h3>
+                    <ul class="text-sm text-stone-500 space-y-3 font-light">
+                        <li>Chemical Dependency</li>
+                        <li>Gambling Evaluations</li>
+                        <li>Court-Related Requirements</li>
+                    </ul>
+                </div>
+
+                <!-- Addiction -->
+                <div class="bg-white p-12 hover:bg-stone-50 group relative overflow-hidden service-card cursor-default interactable">
+                    <div class="absolute top-0 left-0 w-1 h-0 bg-[#6172A8] group-hover:h-full transition-all duration-700 ease-in-out"></div>
+                    <iconify-icon icon="lucide:activity" width="32" class="text-stone-300 mb-8 group-hover:text-[#6172A8] transition-colors duration-500"></iconify-icon>
+                    <h3 class="font-serif text-2xl text-stone-900 mb-4">Addiction</h3>
+                    <ul class="text-sm text-stone-500 space-y-3 font-light">
+                        <li>Recovery Support</li>
+                        <li>Chronic Relapse</li>
+                        <li>Co-Occurring Disorders</li>
+                    </ul>
+                </div>
+
+                <!-- Mental Health -->
+                <div class="bg-white p-12 hover:bg-stone-50 group relative overflow-hidden service-card cursor-default interactable">
+                    <div class="absolute top-0 left-0 w-1 h-0 bg-[#6172A8] group-hover:h-full transition-all duration-700 ease-in-out"></div>
+                    <iconify-icon icon="lucide:heart-handshake" width="32" class="text-stone-300 mb-8 group-hover:text-[#6172A8] transition-colors duration-500"></iconify-icon>
+                    <h3 class="font-serif text-2xl text-stone-900 mb-4">Mental Health</h3>
+                    <ul class="text-sm text-stone-500 space-y-3 font-light">
+                        <li>Depression & Anxiety</li>
+                        <li>Trauma & Grief</li>
+                        <li>Stress Management</li>
+                    </ul>
+                </div>
+
+                <!-- Relationships -->
+                <div class="bg-white p-12 hover:bg-stone-50 group relative overflow-hidden service-card cursor-default interactable">
+                    <div class="absolute top-0 left-0 w-1 h-0 bg-[#6172A8] group-hover:h-full transition-all duration-700 ease-in-out"></div>
+                    <iconify-icon icon="lucide:users" width="32" class="text-stone-300 mb-8 group-hover:text-[#6172A8] transition-colors duration-500"></iconify-icon>
+                    <h3 class="font-serif text-2xl text-stone-900 mb-4">Relationships</h3>
+                    <ul class="text-sm text-stone-500 space-y-3 font-light">
+                        <li>Couples Counseling</li>
+                        <li>Communication Skills</li>
+                        <li>Relationship Dynamics</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Methodology Banner -->
+            <div class="mt-20 bg-stone-900 text-stone-300 p-12 md:p-16 relative overflow-hidden rounded-sm shadow-2xl">
+                 <div class="relative z-10 grid md:grid-cols-3 gap-12 items-center">
+                     <div class="md:col-span-1">
+                        <span class="text-[#6172A8] text-[10px] font-bold tracking-[0.2em] uppercase block mb-4">Methodology</span>
+                        <h3 class="text-4xl font-serif text-white">Counseling Approach</h3>
+                     </div>
+                     <div class="md:col-span-2 border-l border-stone-700 pl-10">
+                        <p class="mb-8 font-light leading-relaxed text-lg">My approach is person-centered, collaborative, and goal-focused. We will develop an individualized treatment plan focused on growth, healing, and long-term change.</p>
+                        <div class="flex flex-wrap gap-6 text-xs font-bold uppercase tracking-wider text-white">
+                            <span class="flex items-center gap-3"><div class="w-2 h-2 bg-[#6172A8] rounded-full"></div> Talk Therapy</span>
+                            <span class="flex items-center gap-3"><div class="w-2 h-2 bg-[#6172A8] rounded-full"></div> CBT</span>
+                            <span class="flex items-center gap-3"><div class="w-2 h-2 bg-[#6172A8] rounded-full"></div> EMDR</span>
+                        </div>
+                     </div>
+                 </div>
+                 <!-- Decorative Pattern -->
+                 <div class="absolute top-0 right-0 w-96 h-96 bg-stone-800 rounded-full blur-[100px] opacity-30 -translate-y-1/2 translate-x-1/3"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Common Questions -->
+    <section class="py-32 px-6 bg-white">
+        <div class="max-w-4xl mx-auto">
+             <div class="text-center mb-20">
+                <h2 class="text-4xl font-serif text-stone-900">Common Questions</h2>
+                <div class="h-px w-24 bg-[#6172A8] mx-auto mt-8"></div>
+            </div>
+
+            <div class="space-y-8">
+                <!-- Question Block -->
+                <div class="group border-b border-stone-200 pb-8 hover:border-[#6172A8] transition-colors duration-300 interactable">
+                    <h3 class="text-xl font-serif text-stone-900 mb-4 group-hover:text-[#6172A8] transition-colors">How Can Counseling Help Me?</h3>
+                    <p class="text-stone-500 text-base leading-relaxed font-light pl-4 border-l border-transparent group-hover:border-stone-200 transition-all">
+                        Counseling can help you gain insight into yourself, your goals, and values, develop healthier coping skills, improve relationships, and change negative behavior patterns. The benefits depend on active participation and applying what you learn outside of sessions.
+                    </p>
+                </div>
+
+                <div class="group border-b border-stone-200 pb-8 hover:border-[#6172A8] transition-colors duration-300 interactable">
+                    <h3 class="text-xl font-serif text-stone-900 mb-4 group-hover:text-[#6172A8] transition-colors">Do I Really Need Counseling?</h3>
+                    <p class="text-stone-500 text-base leading-relaxed font-light pl-4 border-l border-transparent group-hover:border-stone-200 transition-all">
+                        Everyone faces challenges. Seeking counseling is a sign of strength and self-awareness. It provides tools, support, and long-lasting strategies to help avoid relapse, manage triggers, and overcome life’s challenges.
+                    </p>
+                </div>
+
+                <div class="group border-b border-stone-200 pb-8 hover:border-[#6172A8] transition-colors duration-300 interactable">
+                    <h3 class="text-xl font-serif text-stone-900 mb-4 group-hover:text-[#6172A8] transition-colors">Why Do People Seek Counseling?</h3>
+                    <p class="text-stone-500 text-base leading-relaxed font-light pl-4 border-l border-transparent group-hover:border-stone-200 transition-all">
+                        Reasons include life transitions (divorce, job changes, loss), addiction or relapse concerns, relationship difficulties, emotional distress, or simply for personal growth and self-understanding.
+                    </p>
+                </div>
+
+                <div class="pb-8 interactable">
+                    <h3 class="text-xl font-serif text-stone-900 mb-4">What Is Counseling Like?</h3>
+                    <p class="text-stone-500 text-base leading-relaxed font-light mb-4">
+                        Sessions typically include discussing current life events, exploring relevant personal history, reviewing progress, and developing practical tools.
+                    </p>
+                    <div class="bg-[#F8F8F7] p-6 border border-stone-200 mt-4 rounded-sm flex items-start gap-4">
+                        <iconify-icon icon="lucide:lock" class="text-[#6172A8] text-xl mt-1"></iconify-icon>
+                        <div>
+                            <h4 class="text-xs font-bold uppercase tracking-widest text-stone-900 mb-2">Confidentiality & Privacy</h4>
+                            <p class="text-sm text-stone-500 font-light">Confidentiality is a cornerstone of counseling. Information is never shared without written consent, except as required by law (e.g., suspected abuse or threats of serious harm).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rates & Insurance -->
+    <section id="rates" class="py-32 px-6 bg-[#f5f5f4]">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-20">
+                
+                <!-- Pricing -->
+                <div>
+                    <span class="text-[#6172A8] text-xs font-bold tracking-[0.2em] uppercase mb-4 block">Investment</span>
+                    <h2 class="text-4xl font-serif text-stone-900 mb-10">Rates & Payment</h2>
+                    
+                    <div class="bg-white shadow-2xl shadow-stone-200/50 p-10 border-t-4 border-stone-900 transform hover:-translate-y-1 transition-transform duration-300">
+                        <div class="flex justify-between items-end border-b border-stone-100 pb-6 mb-6">
+                            <div>
+                                <h4 class="font-serif text-xl text-stone-900">Individual Session</h4>
+                                <span class="text-xs text-stone-400 uppercase tracking-wider font-bold">50 Minutes</span>
+                            </div>
+                            <div class="text-right">
+                                <span class="text-3xl font-serif text-stone-900">$175</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-end pb-2">
+                            <div>
+                                <h4 class="font-serif text-xl text-stone-900">Evaluation</h4>
+                                <span class="text-xs text-stone-400 uppercase tracking-wider font-bold">Chemical Dependency</span>
+                            </div>
+                            <div class="text-right">
+                                <span class="text-3xl font-serif text-stone-900">$350</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-10 space-y-6">
+                        <div>
+                            <h4 class="text-sm font-bold text-stone-900 uppercase tracking-wider mb-4">Payment Methods Accepted</h4>
+                            <div class="flex gap-6 text-stone-500 text-sm font-medium">
+                                <span class="flex items-center gap-2"><iconify-icon icon="lucide:check-circle" class="text-[#6172A8]"></iconify-icon> Cash</span>
+                                <span class="flex items-center gap-2"><iconify-icon icon="lucide:check-circle" class="text-[#6172A8]"></iconify-icon> Check</span>
+                                <span class="flex items-center gap-2"><iconify-icon icon="lucide:check-circle" class="text-[#6172A8]"></iconify-icon> Major Credit Cards</span>
+                            </div>
+                        </div>
+                        <div class="text-xs text-stone-400 leading-relaxed italic border-l-2 border-stone-300 pl-4 py-1">
+                            Reduced-fee services are available on a limited basis. Appointments canceled with less than 24 hours’ notice will be charged half the session fee.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Insurance -->
+                <div>
+                    <span class="text-[#6172A8] text-xs font-bold tracking-[0.2em] uppercase mb-4 block">Coverage</span>
+                    <h2 class="text-4xl font-serif text-stone-900 mb-10">Insurance Accepted</h2>
+                    <p class="text-stone-600 font-light mb-10 leading-relaxed">Most insurance plans are accepted. I am a preferred provider with many companies, which may reduce your out-of-pocket cost. Please verify benefits directly with your provider.</p>
+                    
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="p-5 bg-white border border-stone-200 flex items-center gap-3 text-sm text-stone-700 font-medium hover:border-[#6172A8] hover:shadow-lg transition-all duration-300 cursor-default interactable">
+                            <div class="w-1.5 h-1.5 bg-stone-900 rounded-full"></div> Aetna
+                        </div>
+                        <div class="p-5 bg-white border border-stone-200 flex items-center gap-3 text-sm text-stone-700 font-medium hover:border-[#6172A8] hover:shadow-lg transition-all duration-300 cursor-default interactable">
+                            <div class="w-1.5 h-1.5 bg-stone-900 rounded-full"></div> BCBS Montana
+                        </div>
+                        <div class="p-5 bg-white border border-stone-200 flex items-center gap-3 text-sm text-stone-700 font-medium hover:border-[#6172A8] hover:shadow-lg transition-all duration-300 cursor-default interactable">
+                            <div class="w-1.5 h-1.5 bg-stone-900 rounded-full"></div> Cigna
+                        </div>
+                        <div class="p-5 bg-white border border-stone-200 flex items-center gap-3 text-sm text-stone-700 font-medium hover:border-[#6172A8] hover:shadow-lg transition-all duration-300 cursor-default interactable">
+                            <div class="w-1.5 h-1.5 bg-stone-900 rounded-full"></div> Humana
+                        </div>
+                        <div class="p-5 bg-white border border-stone-200 flex items-center gap-3 text-sm text-stone-700 font-medium hover:border-[#6172A8] hover:shadow-lg transition-all duration-300 cursor-default interactable">
+                            <div class="w-1.5 h-1.5 bg-stone-900 rounded-full"></div> Medicaid
+                        </div>
+                        <div class="p-5 bg-white border border-stone-200 flex items-center gap-3 text-sm text-stone-700 font-medium hover:border-[#6172A8] hover:shadow-lg transition-all duration-300 cursor-default interactable">
+                            <div class="w-1.5 h-1.5 bg-stone-900 rounded-full"></div> Pacific Source
+                        </div>
+                        <div class="p-5 bg-white border border-stone-200 flex items-center gap-3 text-sm text-stone-700 font-medium hover:border-[#6172A8] hover:shadow-lg transition-all duration-300 cursor-default interactable">
+                            <div class="w-1.5 h-1.5 bg-stone-900 rounded-full"></div> United
+                        </div>
+                        <div class="p-5 bg-white border border-stone-200 flex items-center gap-3 text-sm text-stone-700 font-medium hover:border-[#6172A8] hover:shadow-lg transition-all duration-300 cursor-default interactable">
+                            <div class="w-1.5 h-1.5 bg-stone-900 rounded-full"></div> TriWest
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Detailed -->
+    <section id="about" class="py-32 px-6 bg-white border-b border-stone-200">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row gap-16 items-center">
+                <div class="flex-1 space-y-8">
+                    <h2 class="text-4xl font-serif text-stone-900">About Me</h2>
+                    <div class="prose prose-stone text-stone-600 font-light leading-relaxed">
+                        <p>
+                            I am a dually licensed LCPC and LAC with over 40 years of counseling experience in the Billings, Montana community. I specialize in addiction, mental health, trauma, grief, and couples counseling.
+                        </p>
+                        <p>
+                            I believe in walking alongside clients, helping them build on their strengths, gain insight, and create meaningful change. I offer online telehealth appointments only, allowing you to access support from the comfort of your own home.
+                        </p>
+                        <p>
+                            I utilize various therapies depending upon the client's needs, including Talk Therapy, Cognitive Behavioral Therapy (CBT), and I am trained in Eye Movement Desensitization and Reprocessing (EMDR).
+                        </p>
+                    </div>
+                    <div class="mt-8 pt-8 border-t border-stone-100 grid grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="text-xs font-bold uppercase tracking-widest text-stone-900 mb-2">Education</h4>
+                            <p class="text-sm text-stone-500">M.S. Rehabilitation & Mental Health<br>MSU-Billings</p>
+                        </div>
+                        <div>
+                            <h4 class="text-xs font-bold uppercase tracking-widest text-stone-900 mb-2">Licenses</h4>
+                            <p class="text-sm text-stone-500">LCPC #25244<br>LAC #1400</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/3 relative group">
+                    <div class="absolute -inset-4 border border-stone-200 group-hover:border-[#6172A8] transition-colors duration-500"></div>
+                    <img src="https://cdcssl.ibsrv.net/ibimg/smb/300x249_80/webmgr/1b/q/n/naadac-photo.jpg.webp?65f81725c248c4e1f2f46486ccda2874" alt="Dianna Grantham" class="w-full grayscale hover:grayscale-0 transition-all duration-700 shadow-xl relative z-10">
+                    <div class="mt-6 bg-stone-50 p-6 border-l-2 border-[#6172A8] relative z-10">
+                        <p class="text-xs text-stone-500 italic font-serif">"I enjoy being a wife, mother, and nana. I love to fish the mountain lakes and streams of Montana!"</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hot Topics / Resources (New Horizontal Scroll Layout) -->
+    <section id="topics" class="py-32 px-6 bg-[#f0f4f8] border-t border-stone-200">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-20 max-w-3xl mx-auto text-reveal-wrapper">
+                <span class="text-[#6172A8] text-xs font-bold tracking-[0.2em] uppercase mb-4 block text-reveal">Resources</span>
+                <h2 class="text-4xl md:text-5xl font-serif text-stone-900 mb-6 text-reveal">Hot Topics</h2>
+                <p class="text-stone-500 font-light text-lg text-reveal">Check out these recent articles from Psychology Today. Swipe to explore topics that will keep you informed and engaged.</p>
+            </div>
+
+            <!-- Horizontal Scroll Container -->
+            <div class="flex overflow-x-auto gap-8 pb-12 -mx-6 px-6 snap-x snap-mandatory no-scrollbar cursor-grab active:cursor-grabbing">
+                <!-- Article Card 1 -->
+                <a href="https://www.psychologytoday.com/us/blog/when-disaster-strikes-inside-disaster-psychology/201811/immunize-yourself-against-anxiety-and" target="_blank" class="min-w-[320px] md:min-w-[380px] snap-center group bg-white p-10 border border-stone-200 hover:border-[#6172A8] transition-all duration-500 hover:shadow-2xl hover:-translate-y-2 flex flex-col relative overflow-hidden rounded-sm interactable">
+                    <div class="absolute top-6 right-6 w-10 h-10 bg-[#f0f4f8] rounded-full group-hover:bg-[#6172A8] group-hover:text-white transition-all duration-300 transform group-hover:scale-110 group-hover:rotate-45 flex items-center justify-center">
+                        <iconify-icon icon="lucide:arrow-up-right" class="text-stone-400 group-hover:text-white text-lg"></iconify-icon>
+                    </div>
+                    <span class="text-[10px] font-bold tracking-widest uppercase text-[#6172A8] mb-4 block">Anxiety</span>
+                    <h3 class="font-serif text-2xl text-stone-900 mb-4 group-hover:text-[#6172A8] transition-colors leading-tight">Immunize Yourself Against Anxiety & Stress</h3>
+                    <p class="text-stone-500 text-sm font-light leading-relaxed mb-8 flex-grow">Hard to believe? Findings from neuroscience suggest it’s possible!!</p>
+                    <div class="mt-auto border-t border-stone-100 pt-4 flex justify-between items-center text-xs text-stone-400 font-medium uppercase tracking-wide">
+                        <span>Read Article</span>
+                        <span class="group-hover:translate-x-1 transition-transform">→</span>
+                    </div>
+                </a>
+
+                <!-- Article Card 2 -->
+                <a href="https://www.psychologytoday.com/us/blog/dont-delay/201811/how-sleep-and-self-control-relate-wasting-time-work" target="_blank" class="min-w-[320px] md:min-w-[380px] snap-center group bg-white p-10 border border-stone-200 hover:border-[#6172A8] transition-all duration-500 hover:shadow-2xl hover:-translate-y-2 flex flex-col relative overflow-hidden rounded-sm interactable">
+                    <div class="absolute top-6 right-6 w-10 h-10 bg-[#f0f4f8] rounded-full group-hover:bg-[#6172A8] group-hover:text-white transition-all duration-300 transform group-hover:scale-110 group-hover:rotate-45 flex items-center justify-center">
+                        <iconify-icon icon="lucide:arrow-up-right" class="text-stone-400 group-hover:text-white text-lg"></iconify-icon>
+                    </div>
+                    <span class="text-[10px] font-bold tracking-widest uppercase text-[#6172A8] mb-4 block">Self-Control</span>
+                    <h3 class="font-serif text-2xl text-stone-900 mb-4 group-hover:text-[#6172A8] transition-colors leading-tight">How Sleep Relates to Wasting Time</h3>
+                    <p class="text-stone-500 text-sm font-light leading-relaxed mb-8 flex-grow">Not sleeping well? Low on self-control? This research speaks to you.</p>
+                    <div class="mt-auto border-t border-stone-100 pt-4 flex justify-between items-center text-xs text-stone-400 font-medium uppercase tracking-wide">
+                        <span>Read Article</span>
+                        <span class="group-hover:translate-x-1 transition-transform">→</span>
+                    </div>
+                </a>
+
+                <!-- Article Card 3 -->
+                <a href="https://www.psychologytoday.com/us/blog/the-squeaky-wheel/201811/why-some-people-can-never-admit-they-re-wrong" target="_blank" class="min-w-[320px] md:min-w-[380px] snap-center group bg-white p-10 border border-stone-200 hover:border-[#6172A8] transition-all duration-500 hover:shadow-2xl hover:-translate-y-2 flex flex-col relative overflow-hidden rounded-sm interactable">
+                    <div class="absolute top-6 right-6 w-10 h-10 bg-[#f0f4f8] rounded-full group-hover:bg-[#6172A8] group-hover:text-white transition-all duration-300 transform group-hover:scale-110 group-hover:rotate-45 flex items-center justify-center">
+                        <iconify-icon icon="lucide:arrow-up-right" class="text-stone-400 group-hover:text-white text-lg"></iconify-icon>
+                    </div>
+                    <span class="text-[10px] font-bold tracking-widest uppercase text-[#6172A8] mb-4 block">Behavior</span>
+                    <h3 class="font-serif text-2xl text-stone-900 mb-4 group-hover:text-[#6172A8] transition-colors leading-tight">Why Some People Can Never Admit They’re Wrong</h3>
+                    <p class="text-stone-500 text-sm font-light leading-relaxed mb-8 flex-grow">Psychological rigidity is not a sign of strength. Learn why.</p>
+                    <div class="mt-auto border-t border-stone-100 pt-4 flex justify-between items-center text-xs text-stone-400 font-medium uppercase tracking-wide">
+                        <span>Read Article</span>
+                        <span class="group-hover:translate-x-1 transition-transform">→</span>
+                    </div>
+                </a>
+
+                <!-- Article Card 4 -->
+                <a href="https://www.psychologytoday.com/us/blog/brainstorm/201811/rising-temperatures-could-worsen-mental-health" target="_blank" class="min-w-[320px] md:min-w-[380px] snap-center group bg-white p-10 border border-stone-200 hover:border-[#6172A8] transition-all duration-500 hover:shadow-2xl hover:-translate-y-2 flex flex-col relative overflow-hidden rounded-sm interactable">
+                    <div class="absolute top-6 right-6 w-10 h-10 bg-[#f0f4f8] rounded-full group-hover:bg-[#6172A8] group-hover:text-white transition-all duration-300 transform group-hover:scale-110 group-hover:rotate-45 flex items-center justify-center">
+                        <iconify-icon icon="lucide:arrow-up-right" class="text-stone-400 group-hover:text-white text-lg"></iconify-icon>
+                    </div>
+                    <span class="text-[10px] font-bold tracking-widest uppercase text-[#6172A8] mb-4 block">Environment</span>
+                    <h3 class="font-serif text-2xl text-stone-900 mb-4 group-hover:text-[#6172A8] transition-colors leading-tight">Rising Temperatures Could Worsen Mental Health</h3>
+                    <p class="text-stone-500 text-sm font-light leading-relaxed mb-8 flex-grow">A large study highlights the psychological risks of climate change.</p>
+                    <div class="mt-auto border-t border-stone-100 pt-4 flex justify-between items-center text-xs text-stone-400 font-medium uppercase tracking-wide">
+                        <span>Read Article</span>
+                        <span class="group-hover:translate-x-1 transition-transform">→</span>
+                    </div>
+                </a>
+
+                <!-- Article Card 5 -->
+                <a href="https://www.psychologytoday.com/us/blog/close-encounters/201810/what-happens-when-in-person-socializing-meets-smartphones" target="_blank" class="min-w-[320px] md:min-w-[380px] snap-center group bg-white p-10 border border-stone-200 hover:border-[#6172A8] transition-all duration-500 hover:shadow-2xl hover:-translate-y-2 flex flex-col relative overflow-hidden rounded-sm interactable">
+                    <div class="absolute top-6 right-6 w-10 h-10 bg-[#f0f4f8] rounded-full group-hover:bg-[#6172A8] group-hover:text-white transition-all duration-300 transform group-hover:scale-110 group-hover:rotate-45 flex items-center justify-center">
+                        <iconify-icon icon="lucide:arrow-up-right" class="text-stone-400 group-hover:text-white text-lg"></iconify-icon>
+                    </div>
+                    <span class="text-[10px] font-bold tracking-widest uppercase text-[#6172A8] mb-4 block">Connection</span>
+                    <h3 class="font-serif text-2xl text-stone-900 mb-4 group-hover:text-[#6172A8] transition-colors leading-tight">In-Person Socializing Meets Smartphones</h3>
+                    <p class="text-stone-500 text-sm font-light leading-relaxed mb-8 flex-grow">Research examines how social multi-tasking affects mood and connection.</p>
+                    <div class="mt-auto border-t border-stone-100 pt-4 flex justify-between items-center text-xs text-stone-400 font-medium uppercase tracking-wide">
+                        <span>Read Article</span>
+                        <span class="group-hover:translate-x-1 transition-transform">→</span>
+                    </div>
+                </a>
+
+                <!-- Article Card 6 -->
+                <a href="https://www.psychologytoday.com/us/blog/lifetime-connections/201810/relapse-triggers-what-you-need-avoid" target="_blank" class="min-w-[320px] md:min-w-[380px] snap-center group bg-white p-10 border border-stone-200 hover:border-[#6172A8] transition-all duration-500 hover:shadow-2xl hover:-translate-y-2 flex flex-col relative overflow-hidden rounded-sm interactable">
+                    <div class="absolute top-6 right-6 w-10 h-10 bg-[#f0f4f8] rounded-full group-hover:bg-[#6172A8] group-hover:text-white transition-all duration-300 transform group-hover:scale-110 group-hover:rotate-45 flex items-center justify-center">
+                        <iconify-icon icon="lucide:arrow-up-right" class="text-stone-400 group-hover:text-white text-lg"></iconify-icon>
+                    </div>
+                    <span class="text-[10px] font-bold tracking-widest uppercase text-[#6172A8] mb-4 block">Addiction</span>
+                    <h3 class="font-serif text-2xl text-stone-900 mb-4 group-hover:text-[#6172A8] transition-colors leading-tight">Relapse Triggers: What You Need to Avoid</h3>
+                    <p class="text-stone-500 text-sm font-light leading-relaxed mb-8 flex-grow">Drinking to celebrate or drinking to forget??</p>
+                    <div class="mt-auto border-t border-stone-100 pt-4 flex justify-between items-center text-xs text-stone-400 font-medium uppercase tracking-wide">
+                        <span>Read Article</span>
+                        <span class="group-hover:translate-x-1 transition-transform">→</span>
+                    </div>
+                </a>
+
+                <!-- Article Card 7 -->
+                <a href="https://www.psychologytoday.com/us/blog/the-moment-youth/201811/is-too-much-screen-time-affecting-your-child-s-health" target="_blank" class="min-w-[320px] md:min-w-[380px] snap-center group bg-white p-10 border border-stone-200 hover:border-[#6172A8] transition-all duration-500 hover:shadow-2xl hover:-translate-y-2 flex flex-col relative overflow-hidden rounded-sm interactable">
+                    <div class="absolute top-6 right-6 w-10 h-10 bg-[#f0f4f8] rounded-full group-hover:bg-[#6172A8] group-hover:text-white transition-all duration-300 transform group-hover:scale-110 group-hover:rotate-45 flex items-center justify-center">
+                        <iconify-icon icon="lucide:arrow-up-right" class="text-stone-400 group-hover:text-white text-lg"></iconify-icon>
+                    </div>
+                    <span class="text-[10px] font-bold tracking-widest uppercase text-[#6172A8] mb-4 block">Health</span>
+                    <h3 class="font-serif text-2xl text-stone-900 mb-4 group-hover:text-[#6172A8] transition-colors leading-tight">Too Much Screen Time?</h3>
+                    <p class="text-stone-500 text-sm font-light leading-relaxed mb-8 flex-grow">New research links digital media usage with lower mental health outcomes.</p>
+                    <div class="mt-auto border-t border-stone-100 pt-4 flex justify-between items-center text-xs text-stone-400 font-medium uppercase tracking-wide">
+                        <span>Read Article</span>
+                        <span class="group-hover:translate-x-1 transition-transform">→</span>
+                    </div>
+                </a>
+            </div>
+
+            <div class="mt-16 text-center text-reveal-wrapper">
+                <p class="text-stone-400 text-sm font-light text-reveal">Content provided by <a href="https://www.psychologytoday.com" target="_blank" class="text-[#6172A8] hover:underline interactable">Psychology Today</a>. Visit the <a href="https://www.psychologytoday.com/basics" target="_blank" class="text-[#6172A8] hover:underline interactable">Topics Stream</a> for more.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Map -->
+    <section id="contact" class="bg-stone-900 text-stone-400 py-32 px-6 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="grid lg:grid-cols-2 gap-20">
+                <!-- Contact Info -->
+                <div>
+                    <span class="text-[#6172A8] text-xs font-bold tracking-[0.2em] uppercase mb-4 block">Get in Touch</span>
+                    <h2 class="text-5xl font-serif text-white mb-10">Start Your Journey</h2>
+                    <p class="font-light mb-12 max-w-md text-lg leading-relaxed">My hours are flexible and by appointment. I am available after normal business hours for your convenience.</p>
+                    
+                    <div class="grid sm:grid-cols-2 gap-16 mb-12">
+                        <div>
+                            <h4 class="text-white font-serif text-xl mb-6">Contact Info</h4>
+                            <div class="space-y-4 text-sm font-light">
+                                <p class="flex items-start gap-4"><iconify-icon icon="lucide:map-pin" class="mt-1 text-[#6172A8]"></iconify-icon> <span>2475 Village Lane Suite 101<br>Billings, MT 59102</span></p>
+                                <p class="flex items-center gap-4"><iconify-icon icon="lucide:phone" class="text-[#6172A8]"></iconify-icon> <a href="tel:4069276119" class="hover:text-white transition underline decoration-stone-700 underline-offset-4 interactable">(406) 927-6119</a></p>
+                                <p class="flex items-center gap-4"><iconify-icon icon="lucide:printer" class="text-[#6172A8]"></iconify-icon> (406) 248-6252</p>
+                            </div>
+                        </div>
+                        <div>
+                            <h4 class="text-white font-serif text-xl mb-6">Office Hours</h4>
+                            <ul class="space-y-3 text-sm font-light">
+                                <li class="flex justify-between border-b border-stone-800 pb-2"><span>Mon - Thu</span> <span class="text-white font-medium">10am - 7pm</span></li>
+                                <li class="flex justify-between border-b border-stone-800 pb-2"><span>Fri - Sun</span> <span class="text-stone-600">Closed</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Map & Form Container -->
+                <div class="space-y-12">
+                    <!-- Map -->
+                    <div class="bg-stone-800 p-2 rounded-sm shadow-2xl relative group">
+                        <div class="absolute inset-0 bg-[#6172A8] opacity-0 group-hover:opacity-10 transition-opacity pointer-events-none z-10"></div>
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2781.8469081763315!2d-108.55455909999999!3d45.794294699999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x53487c9d398c7b27%3A0x426ef31e65c2c477!2s2475%20Village%20Ln%2C%20Billings%2C%20MT%2059102!5e0!3m2!1sen!2sus!4v1765937508213!5m2!1sen!2sus" width="100%" height="300" style="border:0; opacity: 0.7; filter: grayscale(100%) invert(10%);" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="hover:filter-none hover:opacity-100 transition-all duration-500"></iframe>
+                    </div>
+
+                    <!-- Contact Form Wrapper -->
+                    <div class="bg-stone-800 p-10 rounded-sm shadow-2xl border-t border-stone-700">
+                        <h3 class="text-2xl font-serif text-white mb-8">Contact Me Today</h3>
+                        <form class="space-y-6">
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-xs uppercase tracking-widest text-stone-500 mb-2 font-bold">Name *</label>
+                                    <input type="text" class="w-full bg-stone-900 border border-stone-700 p-4 text-white focus:outline-none focus:border-[#6172A8] focus:bg-stone-900/50 transition-colors placeholder-stone-700 interactable">
+                                </div>
+                                <div>
+                                    <label class="block text-xs uppercase tracking-widest text-stone-500 mb-2 font-bold">Email *</label>
+                                    <input type="email" class="w-full bg-stone-900 border border-stone-700 p-4 text-white focus:outline-none focus:border-[#6172A8] focus:bg-stone-900/50 transition-colors placeholder-stone-700 interactable">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-xs uppercase tracking-widest text-stone-500 mb-2 font-bold">Message</label>
+                                <textarea rows="4" class="w-full bg-stone-900 border border-stone-700 p-4 text-white focus:outline-none focus:border-[#6172A8] focus:bg-stone-900/50 transition-colors placeholder-stone-700 interactable"></textarea>
+                            </div>
+                            <button type="button" class="btn-magnetic w-full bg-[#6172A8] text-white py-4 text-xs font-bold uppercase tracking-widest hover:bg-[#4a5885] transition-all shadow-lg hover:shadow-[#6172A8]/20 interactable">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-stone-950 text-stone-500 py-12 px-6 border-t border-stone-900">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6 text-xs tracking-wider uppercase font-medium">
+            <p>&copy; 2025 Dianna Grantham, PC. All Rights Reserved.</p>
+            <div class="flex gap-8">
+                <a href="#" class="hover:text-white transition-colors relative hover-line interactable">Privacy Policy</a>
+                <a href="#" class="hover:text-white transition-colors relative hover-line interactable">Terms of Service</a>
+            </div>
+            <div class="flex items-center gap-4 opacity-50 hover:opacity-100 transition-opacity">
+                <span class="text-[10px]">Verified By</span>
+                <img src="https://cdcssl.ibsrv.net/ibimg/smb/200x65_80/webmgr/1b/q/n/psychology_today.png.webp?7f2ff3c4fdacd0b2bbd7897791ae4aed" alt="Psychology Today" class="h-6 grayscale">
+            </div>
+        </div>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>
