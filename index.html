@@ -1,635 +1,1240 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dianna Grantham | Licensed Clinical Professional Counselor</title>
-<meta name="description" content="Licensed Clinical Professional Counselor in Billings, MT. Specializing in addiction, depression, and anxiety via secure telehealth.">
-<script src="https://cdn.tailwindcss.com"></script>
-<script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/ScrollTrigger.min.js"></script>
-<!-- Lenis Smooth Scroll -->
-<script src="https://unpkg.com/@studio-freight/lenis@1.0.33/dist/lenis.min.js"></script>
-<link rel="stylesheet" href="style.css">
-<link rel="script" href="script.js">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700;900&display=swap">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Primary SEO Meta Tags (Update canonical domain below when deploying to live custom domain) -->
+  <title>Dianna Grantham, LCPC, LAC | Montana Telehealth Counseling &amp; Evaluations</title>
+  <meta name="description" content="Online HIPAA-compliant telehealth counseling across Montana with Dianna Grantham, LCPC, LAC. Over 40 years of experience in addiction recovery, chemical dependency evaluations, Virtual EMDR, CBT, anxiety, depression, and couples therapy. Montana Medicaid and 24+ insurance plans accepted.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://diannagrathamcounseling.com/">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Dianna Grantham, LCPC, LAC">
+  <meta property="og:title" content="Dianna Grantham, LCPC, LAC | Montana Telehealth Counseling">
+  <meta property="og:description" content="Private, HIPAA-compliant online therapy and chemical dependency evaluations statewide in Montana. Accepting Montana Medicaid and 24+ insurance networks.">
+  <meta property="og:url" content="https://diannagrathamcounseling.com/">
+  <meta property="og:image" content="https://diannagrathamcounseling.com/images/hero-horizon.webp">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Dianna Grantham, LCPC, LAC | Montana Telehealth Counseling">
+  <meta name="twitter:description" content="Move forward with confidence. Secure video telehealth counseling, Virtual EMDR, addiction recovery, and evaluations across Montana.">
+  <meta name="twitter:image" content="https://diannagrathamcounseling.com/images/hero-horizon.webp">
+
+  <!-- Performance Preconnects & Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="images/hero-horizon.webp" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Structured Data (SEO + AEO + GEO) — Phone & email intentionally omitted for anti-spam protection -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MedicalBusiness",
+        "@id": "https://diannagrathamcounseling.com/#practice",
+        "name": "Dianna Grantham, LCPC, LAC — Montana Telehealth Counseling",
+        "url": "https://diannagrathamcounseling.com/",
+        "image": "https://diannagrathamcounseling.com/images/dianna-portrait.webp",
+        "description": "Private, HIPAA-compliant telehealth mental health counseling, addiction recovery therapy, couples counseling, Virtual EMDR, CBT, and chemical dependency & gambling evaluations serving clients statewide across Montana.",
+        "medicalSpecialty": ["Psychiatric", "AddictionMedicine", "MentalHealth"],
+        "priceRange": "$175–$350",
+        "address": {
+          "@type": "PostalAddress",
+          "postOfficeBoxNumber": "30864",
+          "addressLocality": "Billings",
+          "addressRegion": "MT",
+          "postalCode": "59107",
+          "addressCountry": "US"
+        },
+        "areaServed": [
+          { "@type": "State", "name": "Montana" },
+          { "@type": "AdministrativeArea", "name": "Yellowstone County, MT" },
+          { "@type": "AdministrativeArea", "name": "Gallatin County, MT" },
+          { "@type": "AdministrativeArea", "name": "Missoula County, MT" },
+          { "@type": "AdministrativeArea", "name": "Cascade County, MT" },
+          { "@type": "AdministrativeArea", "name": "Silver Bow County, MT" },
+          { "@type": "AdministrativeArea", "name": "Dawson County, MT" }
+        ],
+        "sameAs": [
+          "https://www.psychologytoday.com/us/therapists/dianna-grantham-billings-mt/246520"
+        ],
+        "paymentAccepted": "American Express, Cash, Check, Discover, Mastercard, Visa",
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Montana Telehealth Counseling & Evaluation Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "name": "Free 15-Minute Consultation",
+              "price": "0",
+              "priceCurrency": "USD",
+              "description": "Introductory consultation to ask questions, verify coverage or sliding-scale eligibility, and check telehealth availability."
+            },
+            {
+              "@type": "Offer",
+              "name": "Individual Telehealth Therapy Session (50 Minutes)",
+              "price": "175",
+              "priceCurrency": "USD",
+              "description": "One-on-one HIPAA-compliant video counseling for addiction, anxiety, depression, grief, or trauma (Virtual EMDR & CBT)."
+            },
+            {
+              "@type": "Offer",
+              "name": "Couples & Marital Telehealth Session (50 Minutes)",
+              "price": "200",
+              "priceCurrency": "USD",
+              "description": "Online couples counseling focused on communication, trust restoration, boundaries, and relationship recovery."
+            },
+            {
+              "@type": "Offer",
+              "name": "Chemical Dependency or Gambling Evaluation",
+              "price": "350",
+              "priceCurrency": "USD",
+              "description": "Objective clinical assessment with prompt written level-of-care recommendations for personal clarity or court/DUI mandates."
+            }
+          ]
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://diannagrathamcounseling.com/#dianna",
+        "name": "Dianna Grantham",
+        "honorificSuffix": "LCPC, LAC",
+        "jobTitle": "Licensed Clinical Professional Counselor & Licensed Addiction Counselor",
+        "image": "https://diannagrathamcounseling.com/images/dianna-portrait.webp",
+        "worksFor": { "@id": "https://diannagrathamcounseling.com/#practice" },
+        "knowsAbout": [
+          "Chemical Dependency Evaluations",
+          "Gambling Evaluations",
+          "Addiction Counseling",
+          "Virtual EMDR",
+          "Cognitive Behavioral Therapy (CBT)",
+          "Couples Counseling",
+          "Trauma and Grief Therapy",
+          "Montana Telehealth Counseling"
+        ],
+        "sameAs": [
+          "https://www.psychologytoday.com/us/therapists/dianna-grantham-billings-mt/246520"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How Can Telehealth Counseling Help Me?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Counseling helps you clarify your goals and values, develop healthier coping strategies, strengthen relationships, and shift long-standing behavior patterns. Because sessions are online via encrypted video, you receive the same clinical depth from the privacy of home anywhere in Montana."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How Do I Schedule an Appointment or Free 15-Minute Consultation?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can request a free 15-minute consultation or check open telehealth spots directly through SimplePractice's HIPAA-compliant contact form. Appointment hours vary, and Dianna works flexibly with clients to find a convenient opening."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What Happens During a Chemical Dependency or Gambling Evaluation?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Evaluations ($350) are respectful, objective clinical assessments conducted privately over secure video telehealth. You complete a structured conversation and clinical screening, and Dianna provides prompt written documentation and level-of-care recommendations for personal clarity, family peace of mind, or court and DUI requirements."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do You Accept Montana Medicaid and Health Insurance?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Montana Medicaid is accepted for telehealth counseling and chemical dependency evaluations statewide. Dianna is also in-network with 24+ health plans including BlueCross and BlueShield, Aetna, Allegiance, City of Billings, Community Health Network, FEDMED, First Health Network, HealthNet Federal Services, Humana Commercial, Mountain Health Co-op, PacificSource, and TriWest VA."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How Is My Privacy Protected When Reaching Out Online?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For confidential clinical questions, scheduling, or sharing health history, all communications are routed through SimplePractice's encrypted, HIPAA-compliant client portal. The general contact form on the Contact page is reserved strictly for non-clinical inquiries and must never include Protected Health Information (PHI)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How Does Confidentiality & HIPAA Privacy Work in Therapy?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Confidentiality is the cornerstone of counseling. Your information is never shared without your explicit written consent, except as required by law such as suspected abuse or imminent threat of serious harm."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
-<body class="antialiased font-light relative bg-[#Fdfdfc] text-stone-600">
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <!-- Custom Cursor -->
-    <div class="cursor-dot"></div>
-    <div class="cursor-outline"></div>
-
-    <!-- Navigation -->
-    <nav class="fixed top-0 w-full z-50 glass-nav border-b border-stone-100/50 transition-all duration-300" id="navbar">
-        <div class="flex h-24 max-w-7xl mx-auto px-6 items-center justify-between">
-            <a href="#" class="flex items-center gap-3 group interactable">
-                <div class="w-10 h-10 bg-stone-900 text-stone-50 flex items-center justify-center font-serif text-lg italic rounded-sm shadow-md transition-all duration-500 group-hover:bg-[#6172A8] group-hover:scale-110">
-                    DG
-                </div>
-                <div class="flex flex-col">
-                    <span class="text-sm font-serif font-bold tracking-wide text-stone-900 uppercase group-hover:text-[#6172A8] transition-colors">Dianna Grantham</span>
-                    <span class="text-[10px] tracking-widest text-stone-500 uppercase">LCPC, LAC</span>
-                </div>
+  <!-- Architectural Sticky Header -->
+  <header class="site-header header-overlay" data-header data-overlay="true">
+    <div class="header-inner">
+      <nav class="nav-left" aria-label="Primary navigation">
+        <!-- Services Dropdown ("Drop") -->
+        <div class="nav-dropdown" data-dropdown>
+          <button
+            type="button"
+            class="nav-drop-trigger"
+            data-dropdown-trigger
+            aria-expanded="false"
+            aria-controls="services-drop-menu"
+          >
+            Services <span class="drop-plus" aria-hidden="true">+</span>
+          </button>
+          <div class="dropdown-panel" id="services-drop-menu" role="region" aria-label="Services menu">
+            <span class="dropdown-label">Clinical Specialties</span>
+            <a class="dropdown-link" href="#service-evaluations">
+              <strong>01 · Evaluations</strong>
+              <span>Chemical Dependency &amp; Gambling ($350)</span>
             </a>
-            
-            <!-- Desktop Links -->
-            <div class="hidden md:flex items-center gap-10">
-                <a href="#welcome" class="nav-link text-xs font-medium tracking-widest uppercase text-stone-600 hover:text-stone-900 interactable">Welcome</a>
-                <a href="#services" class="nav-link text-xs font-medium tracking-widest uppercase text-stone-600 hover:text-stone-900 interactable">Services</a>
-                <a href="#rates" class="nav-link text-xs font-medium tracking-widest uppercase text-stone-600 hover:text-stone-900 interactable">Rates</a>
-                <a href="#about" class="nav-link text-xs font-medium tracking-widest uppercase text-stone-600 hover:text-stone-900 interactable">About</a>
-                <a href="#topics" class="nav-link text-xs font-medium tracking-widest uppercase text-stone-600 hover:text-stone-900 interactable">Hot Topics</a>
-                <a href="#contact" class="btn-magnetic px-8 py-3 text-xs font-bold tracking-widest uppercase border border-stone-900 text-stone-900 rounded-sm interactable">
-                    Book Consultation
-                </a>
+            <a class="dropdown-link" href="#service-addiction">
+              <strong>02 · Addiction Recovery</strong>
+              <span>Dual-Licensed LCPC &amp; LAC Support</span>
+            </a>
+            <a class="dropdown-link" href="#service-mental-health">
+              <strong>03 · Mental Health</strong>
+              <span>Virtual EMDR, CBT, Trauma &amp; Anxiety</span>
+            </a>
+            <a class="dropdown-link" href="#service-relationships">
+              <strong>04 · Relationships</strong>
+              <span>Online Couples &amp; Marital Counseling</span>
+            </a>
+            <div class="dropdown-footer">
+              <a class="dropdown-cta" href="#services">View All Services &rarr;</a>
             </div>
-
-            <!-- Mobile Menu Icon -->
-            <button class="md:hidden text-stone-900 p-2 hover:bg-stone-100 rounded-full transition-colors interactable" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
-                <iconify-icon icon="lucide:menu" width="24"></iconify-icon>
-            </button>
+          </div>
         </div>
 
-        <!-- Mobile Menu Dropdown -->
-        <div id="mobile-menu" class="hidden absolute top-24 left-0 w-full bg-[#Fdfdfc] border-b border-stone-200 p-6 flex flex-col gap-6 text-center shadow-xl">
-            <a href="#welcome" class="text-sm font-bold uppercase tracking-widest text-stone-800">Welcome</a>
-            <a href="#services" class="text-sm font-bold uppercase tracking-widest text-stone-800">Services</a>
-            <a href="#rates" class="text-sm font-bold uppercase tracking-widest text-stone-800">Rates</a>
-            <a href="#about" class="text-sm font-bold uppercase tracking-widest text-stone-800">About</a>
-            <a href="#topics" class="text-sm font-bold uppercase tracking-widest text-stone-800">Hot Topics</a>
-            <a href="#contact" class="block w-full py-4 bg-stone-900 text-white uppercase text-xs font-bold tracking-widest">Book Consultation</a>
-        </div>
-    </nav>
+        <a class="nav-link" href="#rates">Rates &amp; Insurance</a>
+        <a class="nav-link" href="about.html">About</a>
+      </nav>
 
+      <a class="brand" href="index.html" aria-label="Dianna Grantham, LCPC, LAC — Home">
+        <span class="brand-name">Dianna Grantham</span>
+        <span class="brand-sub">LCPC, LAC &middot; Montana Telehealth</span>
+      </a>
+
+      <div class="nav-right">
+        <a class="nav-link" href="contact.html">Contact</a>
+        <a
+          class="btn btn-portal"
+          href="https://dianna-grantham.clientsecure.me/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Sign into Portal
+        </a>
+      </div>
+
+      <button
+        type="button"
+        class="mobile-menu-btn"
+        data-mobile-open
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+      >
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <line x1="3" y1="7" x2="21" y2="7"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="17" x2="21" y2="17"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Slide-Out Drawer -->
+  <aside class="mobile-drawer" id="mobile-drawer" data-mobile-drawer aria-hidden="true" aria-label="Mobile navigation">
+    <div>
+      <div class="mobile-drawer-head">
+        <div class="brand" style="align-items:flex-start;text-align:left;">
+          <span class="brand-name">Dianna Grantham</span>
+          <span class="brand-sub">LCPC, LAC &middot; Montana</span>
+        </div>
+        <button type="button" class="mobile-close-btn" data-mobile-close aria-label="Close menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <ul class="mobile-nav-list">
+        <li><a class="mobile-nav-link" href="index.html">Home</a></li>
+        <li>
+          <button type="button" class="mobile-drop-toggle" data-mobile-drop aria-expanded="false" aria-controls="mobile-services-sub">
+            Services <span aria-hidden="true">+</span>
+          </button>
+          <ul class="mobile-sublist" id="mobile-services-sub">
+            <li><a href="#services">All Services Overview</a></li>
+            <li><a href="#service-evaluations">01 · Evaluations</a></li>
+            <li><a href="#service-addiction">02 · Addiction Recovery</a></li>
+            <li><a href="#service-mental-health">03 · Mental Health (EMDR &amp; CBT)</a></li>
+            <li><a href="#service-relationships">04 · Couples &amp; Relationships</a></li>
+          </ul>
+        </li>
+        <li><a class="mobile-nav-link" href="#rates">Rates &amp; Insurance</a></li>
+        <li><a class="mobile-nav-link" href="about.html">About Dianna</a></li>
+        <li><a class="mobile-nav-link" href="contact.html">Contact</a></li>
+        <li><a class="mobile-nav-link" href="privacy-policy.html">Privacy Policy</a></li>
+      </ul>
+    </div>
+
+    <div class="mobile-drawer-actions">
+      <a class="btn btn-light" href="https://dianna-grantham.clientsecure.me/contact-widget" target="_blank" rel="noopener noreferrer">
+        Request Free 15-Min Consult
+      </a>
+      <a class="btn btn-outline-light" href="https://dianna-grantham.clientsecure.me/" target="_blank" rel="noopener noreferrer">
+        Sign into Portal
+      </a>
+    </div>
+  </aside>
+
+  <main id="main-content">
     <!-- Hero Section -->
-    <section class="relative min-h-screen flex flex-col px-6 bg-stone-50 overflow-hidden">
-        <!-- Background Video without Parallax or Overlay -->
-        <div class="absolute inset-0 z-0">
-            <video class="w-full h-full object-cover" autoplay loop muted playsinline>
-                <source src="images/mountain.mp4" type="video/mp4">
-            </video>
-        </div>
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-bg">
+        <img
+          src="images/hero.webp"
+          alt="Warm golden sunrise glowing over peaceful open water and coastal trees, evoking calm renewal"
+          width="1400"
+          height="708"
+          fetchpriority="high"
+        >
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
 
-        <!-- Main Content (Centered Vertically) -->
-        <div class="max-w-7xl mx-auto relative z-10 w-full flex-grow flex flex-col justify-center pt-32 pb-12">
-            <div class="grid lg:grid-cols-2 gap-12 items-center">
-                <div class="space-y-8">
-                    <div class="text-reveal-wrapper">
-                        <div class="text-reveal inline-block border-b border-[#6172A8]/50 pb-1">
-                            <span class="text-xs font-bold tracking-[0.2em] text-[#6172A8] uppercase">Licensed Clinical Professional Counselor</span>
-                        </div>
-                    </div>
-                    
-                    <!-- Grouped Heading Lines to reduce gap -->
-                    <div>
-                        <div class="text-reveal-wrapper">
-                            <h1 class="text-reveal text-6xl md:text-8xl font-serif text-stone-900 leading-none mb-0 pb-1">
-                                Move forward
-                            </h1>
-                        </div>
-                        <div class="text-reveal-wrapper">
-                            <h1 class="text-reveal text-6xl md:text-8xl font-serif italic text-stone-500 leading-none pt-1">
-                                with confidence.
-                            </h1>
-                        </div>
-                    </div>
-                    
-                    <div class="text-reveal-wrapper">
-                        <p class="text-reveal text-lg text-stone-600 max-w-lg leading-relaxed font-light mt-2">
-                            Addiction, depression, and anxiety can be managed. While we can’t change the past, we can work together to resolve current challenges.
-                        </p>
-                    </div>
+      <div class="container hero-content">
+        <div class="hero-grid">
+          <div>
+            <span class="eyebrow eyebrow-light">Dianna Grantham, LCPC, LAC &middot; Montana Telehealth Counseling</span>
+            <h1 id="hero-heading">Move Forward With Confidence</h1>
+            <p class="lead">You don&rsquo;t have to navigate addiction, depression, anxiety, or trauma alone. Work one-on-one from the privacy of home through secure, HIPAA-compliant video telehealth anywhere in Montana.</p>
 
-                    <div class="flex flex-col pt-6 text-reveal-wrapper">
-                        <div class="text-reveal flex flex-col sm:flex-row gap-4 w-full">
-                            <!-- Smaller buttons on mobile, stacked -->
-                            <a href="#contact" class="btn-magnetic px-8 py-3 lg:px-10 lg:py-4 bg-stone-900 text-white text-xs font-bold tracking-widest uppercase hover:shadow-2xl hover:shadow-stone-900/30 text-center transition-shadow border border-stone-900 interactable">
-                                Start Your Journey
-                            </a>
-                            <a href="#services" class="btn-magnetic px-8 py-3 lg:px-10 lg:py-4 border border-stone-400 text-stone-900 text-xs font-bold tracking-widest uppercase hover:border-stone-900 text-center bg-transparent interactable">
-                                Explore Services
-                            </a>
-                        </div>
-                    </div>
-                </div>
+            <div class="btn-group">
+              <a
+                class="btn btn-light"
+                href="https://dianna-grantham.clientsecure.me/contact-widget"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Request Free 15-Min Consultation
+              </a>
+              <a class="btn btn-outline-light" href="#services">Explore Services &amp; Rates</a>
             </div>
-        </div>
 
-        <!-- Floating Info Bar (Responsive: Stacked on Mobile, Row on Desktop) -->
-        <div class="block relative z-20 w-full max-w-7xl mx-auto pb-12 lg:pb-12">
-            <div class="flex flex-col lg:flex-row bg-white/95 backdrop-blur-md w-full lg:w-fit border-[#6172A8] border-t-4 p-8 shadow-2xl items-center gap-6 lg:gap-12 transform hover:-translate-y-2 transition-transform duration-500 rounded-sm">
-                
-                <div class="flex flex-col lg:flex-row gap-6 lg:gap-12 divide-y lg:divide-y-0 lg:divide-x divide-stone-200 w-full lg:w-auto text-center lg:text-left">
-                    <div class="px-2 pt-4 lg:pt-0">
-                        <span class="block text-[10px] uppercase tracking-widest text-stone-400 mb-1">Availability</span>
-                        <span class="block font-serif text-lg text-stone-900">Accepting New Clients</span>
-                    </div>
-                    <div class="px-0 lg:px-8 pt-4 lg:pt-0">
-                        <span class="block text-[10px] uppercase tracking-widest text-stone-400 mb-1">Format</span>
-                        <span class="block font-serif text-lg text-stone-900">Telehealth Only</span>
-                    </div>
-                </div>
+            <p class="hero-note">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+              <span>All clinical inquiries and appointments are encrypted through SimplePractice&rsquo;s HIPAA-compliant portal.</span>
+            </p>
+          </div>
 
-                <a href="#contact" class="group flex items-center gap-3 text-[#6172A8] text-xs font-bold uppercase tracking-widest cursor-pointer interactable mt-2 lg:mt-0">
-                    <span>Free 15-min Consultation</span>
-                    <span class="bg-[#6172A8]/10 p-2 rounded-full group-hover:bg-[#6172A8] group-hover:text-white transition-all duration-300">
-                        <iconify-icon icon="lucide:arrow-right"></iconify-icon>
-                    </span>
-                </a>
+          <div class="hero-portrait-card">
+            <img
+              src="images/dianna-portrait.webp"
+              alt="Portrait of Dianna Grantham, LCPC, LAC smiling warmly outdoors beside evergreen spruce branches"
+              width="320"
+              height="376"
+            >
+            <div>
+              <strong>Dianna Grantham, LCPC, LAC</strong>
+              <small>40+ Years Clinical Experience</small>
+              <small>100% Private Video Telehealth &middot; MT</small>
             </div>
+          </div>
         </div>
+      </div>
+
+      <!-- 3-Card Hero Trust Strip -->
+      <div class="hero-strip-wrap">
+        <div class="container">
+          <div class="hero-strip">
+            <div class="strip-card">
+              <span class="strip-label">Appointment Availability</span>
+              <span class="strip-title">Accepting New Clients &middot; Hours Vary</span>
+              <span class="strip-sub">Reach out via SimplePractice or call (406) 927-6119 to check open spots.</span>
+            </div>
+            <div class="strip-card">
+              <span class="strip-label">Care Format &amp; Coverage</span>
+              <span class="strip-title">100% Telehealth Statewide in Montana</span>
+              <span class="strip-sub">Montana Medicaid &amp; 24+ health insurance plans accepted.</span>
+            </div>
+            <a
+              class="strip-card strip-card-accent"
+              href="https://dianna-grantham.clientsecure.me/contact-widget"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="strip-label">First Step</span>
+              <span class="strip-title">Contact Dianna Securely &rarr;</span>
+              <span class="strip-sub">Encrypted SimplePractice HIPAA request form</span>
+            </a>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- Welcome Section -->
-    <section id="welcome" class="py-32 px-6 bg-white">
-        <div class="max-w-6xl mx-auto">
-            <div class="grid md:grid-cols-12 gap-20 items-center">
-                <div class="md:col-span-5 relative group">
-                    <div class="aspect-[3/4] bg-stone-100 relative overflow-hidden reveal-image">
-                         <img src="images/photo-1.avif" alt="Serene Office" class="w-full h-full object-cover scale-100 group-hover:scale-110 transition-transform duration-[1.5s]">
-                         <div class="absolute inset-0 border-[12px] border-white/90"></div>
-                    </div>
-                    <div class="absolute -bottom-10 -right-10 w-40 h-40 bg-stone-900 text-white p-6 flex flex-col justify-center items-center text-center z-10 shadow-2xl parallax-element" data-speed="0.1">
-                        <span class="block text-4xl font-serif italic"><span class="counter" data-target="40">0</span>+</span>
-                        <span class="block text-[10px] uppercase tracking-widest mt-2 opacity-80">Years Exp.</span>
-                    </div>
-                </div>
-                <div class="md:col-span-7 space-y-10">
-                    <div class="text-reveal-wrapper">
-                        <span class="text-[#6172A8] text-xs font-bold tracking-[0.2em] uppercase block mb-2 text-reveal">Welcome</span>
-                    </div>
-                    <div class="text-reveal-wrapper">
-                        <h2 class="text-5xl font-serif text-stone-900 leading-tight text-reveal">One step closer to <span class="italic text-stone-400">empowering</span> yourself.</h2>
-                    </div>
-                    
-                    <div class="prose prose-stone prose-lg text-stone-600 font-light leading-relaxed">
-                        <p class="mb-6">
-                            Welcome to this site. I offer secure online Telehealth counseling from the convenience of your home. As a dually licensed Clinical Professional Counselor (LCPC) and Licensed Addiction Counselor (LAC), my goal is to help you understand that addiction, depression, and anxiety can be successfully managed.
-                        </p>
-                        <p class="mb-6 border-l-2 border-[#6172A8] pl-6 italic text-stone-500">
-                            "While we can’t change the past, we can work together to better understand and resolve current challenges."
-                        </p>
-                        <p>
-                            I provide a safe, confidential space where we identify long-standing behavior patterns and negative perceptions that may be holding you back from a more fulfilling and meaningful life.
-                        </p>
-                    </div>
-                    
-                    <div class="pt-6 flex items-center gap-6">
-                        <div class="h-px w-16 bg-stone-300"></div>
-                        <span class="font-serif text-2xl italic text-stone-900">Dianna Grantham</span>
-                    </div>
-                </div>
-            </div>
+    <section class="section" id="welcome" aria-labelledby="welcome-heading">
+      <div class="container">
+        <div class="split reveal">
+          <div class="editorial-frame">
+            <img
+              src="images/telehealth.webp"
+              alt="Tranquil blue water stretching to a soft pastel dawn horizon beneath clear skies"
+              width="800"
+              height="504"
+              loading="lazy"
+            >
+            <div class="frame-caption">Calm, private online care &middot; Anywhere in Montana</div>
+          </div>
+
+          <div>
+            <span class="eyebrow">Welcome</span>
+            <h2 id="welcome-heading">One step closer to building practical tools for lasting change.</h2>
+            <p>Welcome to a calm, judgment-free space built around your goals. From the comfort and privacy of your home anywhere in Montana, you can work with a dually licensed Clinical Professional Counselor (LCPC) and Licensed Addiction Counselor (LAC) with over 40 years of hands-on clinical experience.</p>
+
+            <blockquote class="pull-quote">
+              &ldquo;While we can&rsquo;t change the past, we can work together to understand and resolve today&rsquo;s challenges.&rdquo;
+            </blockquote>
+
+            <p>Whether you are seeking a chemical dependency evaluation, working to overcome relapse, healing from grief or trauma, or strengthening your relationship, counseling gives you practical lifetime tools&mdash;so you don&rsquo;t have to be in therapy forever.</p>
+            <p class="signature-line">&mdash; Dianna Grantham, LCPC, LAC</p>
+          </div>
         </div>
+
+        <!-- Quick Anchor Index -->
+        <nav class="jump-bar reveal" aria-label="Jump to homepage section">
+          <span class="jump-bar-label">Quick Jump:</span>
+          <a href="#services">Services &amp; Specialties</a>
+          <a href="#rates">Rates</a>
+          <a href="#insurance">Medicaid &amp; Insurance</a>
+          <a href="#coverage">Montana Coverage</a>
+          <a href="#faq">Common Questions</a>
+          <a href="#about">About Dianna</a>
+        </nav>
+      </div>
     </section>
 
-    <!-- Services Grid -->
-    <section id="services" class="py-32 px-6 bg-stone-50 border-t border-stone-200">
-        <div class="max-w-7xl mx-auto">
-            <div class="text-center mb-20 max-w-3xl mx-auto">
-                <span class="text-stone-400 text-xs font-bold tracking-[0.2em] uppercase mb-4 block">Our Expertise</span>
-                <h2 class="text-4xl md:text-5xl font-serif text-stone-900 mb-6">Services & Specialties</h2>
-                <p class="text-stone-500 font-light text-lg">Treatment is individualized and tailored to your needs through a secure online telehealth platform.</p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-px bg-stone-200 border border-stone-200 service-grid">
-                <!-- Evaluations -->
-                <div class="bg-white p-12 hover:bg-stone-50 group relative overflow-hidden service-card cursor-default interactable">
-                    <div class="absolute top-0 left-0 w-1 h-0 bg-[#6172A8] group-hover:h-full transition-all duration-700 ease-in-out"></div>
-                    <iconify-icon icon="lucide:flask-conical" width="32" class="text-stone-300 mb-8 group-hover:text-[#6172A8] transition-colors duration-500"></iconify-icon>
-                    <h3 class="font-serif text-2xl text-stone-900 mb-4">Evaluations</h3>
-                    <ul class="text-sm text-stone-500 space-y-3 font-light">
-                        <li>Chemical Dependency</li>
-                        <li>Gambling Evaluations</li>
-                        <li>Court-Related Requirements</li>
-                    </ul>
-                </div>
-
-                <!-- Addiction -->
-                <div class="bg-white p-12 hover:bg-stone-50 group relative overflow-hidden service-card cursor-default interactable">
-                    <div class="absolute top-0 left-0 w-1 h-0 bg-[#6172A8] group-hover:h-full transition-all duration-700 ease-in-out"></div>
-                    <iconify-icon icon="lucide:activity" width="32" class="text-stone-300 mb-8 group-hover:text-[#6172A8] transition-colors duration-500"></iconify-icon>
-                    <h3 class="font-serif text-2xl text-stone-900 mb-4">Addiction</h3>
-                    <ul class="text-sm text-stone-500 space-y-3 font-light">
-                        <li>Recovery Support</li>
-                        <li>Chronic Relapse</li>
-                        <li>Co-Occurring Disorders</li>
-                    </ul>
-                </div>
-
-                <!-- Mental Health -->
-                <div class="bg-white p-12 hover:bg-stone-50 group relative overflow-hidden service-card cursor-default interactable">
-                    <div class="absolute top-0 left-0 w-1 h-0 bg-[#6172A8] group-hover:h-full transition-all duration-700 ease-in-out"></div>
-                    <iconify-icon icon="lucide:heart-handshake" width="32" class="text-stone-300 mb-8 group-hover:text-[#6172A8] transition-colors duration-500"></iconify-icon>
-                    <h3 class="font-serif text-2xl text-stone-900 mb-4">Mental Health</h3>
-                    <ul class="text-sm text-stone-500 space-y-3 font-light">
-                        <li>Depression & Anxiety</li>
-                        <li>Trauma & Grief</li>
-                        <li>Stress Management</li>
-                    </ul>
-                </div>
-
-                <!-- Relationships -->
-                <div class="bg-white p-12 hover:bg-stone-50 group relative overflow-hidden service-card cursor-default interactable">
-                    <div class="absolute top-0 left-0 w-1 h-0 bg-[#6172A8] group-hover:h-full transition-all duration-700 ease-in-out"></div>
-                    <iconify-icon icon="lucide:users" width="32" class="text-stone-300 mb-8 group-hover:text-[#6172A8] transition-colors duration-500"></iconify-icon>
-                    <h3 class="font-serif text-2xl text-stone-900 mb-4">Relationships</h3>
-                    <ul class="text-sm text-stone-500 space-y-3 font-light">
-                        <li>Couples Counseling</li>
-                        <li>Communication Skills</li>
-                        <li>Relationship Dynamics</li>
-                    </ul>
-                </div>
-            </div>
-
-            <!-- Methodology Banner -->
-            <div class="mt-20 bg-stone-900 text-stone-300 p-12 md:p-16 relative overflow-hidden rounded-sm shadow-2xl">
-                 <div class="relative z-10 grid md:grid-cols-3 gap-12 items-center">
-                     <div class="md:col-span-1">
-                        <span class="text-[#6172A8] text-[10px] font-bold tracking-[0.2em] uppercase block mb-4">Methodology</span>
-                        <h3 class="text-4xl font-serif text-white">Counseling Approach</h3>
-                     </div>
-                     <div class="md:col-span-2 border-l border-stone-700 pl-10">
-                        <p class="mb-8 font-light leading-relaxed text-lg">My approach is person-centered, collaborative, and goal-focused. We will develop an individualized treatment plan focused on growth, healing, and long-term change.</p>
-                        <div class="flex flex-wrap gap-6 text-xs font-bold uppercase tracking-wider text-white">
-                            <span class="flex items-center gap-3"><div class="w-2 h-2 bg-[#6172A8] rounded-full"></div> Talk Therapy</span>
-                            <span class="flex items-center gap-3"><div class="w-2 h-2 bg-[#6172A8] rounded-full"></div> CBT</span>
-                            <span class="flex items-center gap-3"><div class="w-2 h-2 bg-[#6172A8] rounded-full"></div> EMDR</span>
-                        </div>
-                     </div>
-                 </div>
-                 <!-- Decorative Pattern -->
-                 <div class="absolute top-0 right-0 w-96 h-96 bg-stone-800 rounded-full blur-[100px] opacity-30 -translate-y-1/2 translate-x-1/3"></div>
-            </div>
+    <!-- Services & Specialties (Numbered Editorial Showcase) -->
+    <section class="section section-mist" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow eyebrow-centered">Clinical Expertise &middot; Teens, Adults &amp; Couples</span>
+          <h2 id="services-heading">Services &amp; Specialties</h2>
+          <p class="lead">Every treatment plan is tailored to your strengths and delivered through secure, HIPAA-compliant video telehealth anywhere in Montana.</p>
         </div>
+
+        <div class="grid-4 reveal">
+          <article class="service-card" id="service-evaluations">
+            <div class="service-card-top">
+              <span class="service-num" aria-hidden="true">01</span>
+              <div class="card-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="9" y1="13" x2="15" y2="13"></line>
+                  <line x1="9" y1="17" x2="13" y2="17"></line>
+                </svg>
+              </div>
+            </div>
+            <h3>Evaluations</h3>
+            <p>Respectful, objective clinical assessments with prompt written recommendations for personal clarity, family peace of mind, or court mandates.</p>
+            <ul class="card-list">
+              <li>Chemical Dependency Evaluations ($350)</li>
+              <li>Gambling Evaluations ($350)</li>
+              <li>Court-Related &amp; DUI Requirements</li>
+            </ul>
+            <a class="card-cta" href="https://dianna-grantham.clientsecure.me/contact-widget" target="_blank" rel="noopener noreferrer">
+              Schedule an Evaluation &rarr;
+            </a>
+          </article>
+
+          <article class="service-card" id="service-addiction">
+            <div class="service-card-top">
+              <span class="service-num" aria-hidden="true">02</span>
+              <div class="card-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+              </div>
+            </div>
+            <h3>Addiction</h3>
+            <p>Dual-licensed LCPC &amp; LAC support treating substance or behavioral addiction alongside co-occurring depression, anxiety, or trauma.</p>
+            <ul class="card-list">
+              <li>Ongoing Recovery Support</li>
+              <li>Chronic Relapse Prevention</li>
+              <li>Co-Occurring Mental Health Care</li>
+            </ul>
+            <a class="card-cta" href="https://dianna-grantham.clientsecure.me/contact-widget" target="_blank" rel="noopener noreferrer">
+              Ask About Recovery Care &rarr;
+            </a>
+          </article>
+
+          <article class="service-card" id="service-mental-health">
+            <div class="service-card-top">
+              <span class="service-num" aria-hidden="true">03</span>
+              <div class="card-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"></circle>
+                  <path d="M9 12l2 2 4-4"></path>
+                </svg>
+              </div>
+            </div>
+            <h3>Mental Health</h3>
+            <p>Evidence-based Virtual EMDR and Cognitive Behavioral Therapy (CBT) at a pace that feels safe, steady, and grounded in everyday tools.</p>
+            <ul class="card-list">
+              <li>Trauma, PTSD &amp; Grief (Virtual EMDR)</li>
+              <li>Depression &amp; Anxiety Relief (CBT)</li>
+              <li>Stress Management &amp; Transitions</li>
+            </ul>
+            <a class="card-cta" href="https://dianna-grantham.clientsecure.me/contact-widget" target="_blank" rel="noopener noreferrer">
+              Request Mental Health Consult &rarr;
+            </a>
+          </article>
+
+          <article class="service-card" id="service-relationships">
+            <div class="service-card-top">
+              <span class="service-num" aria-hidden="true">04</span>
+              <div class="card-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+              </div>
+            </div>
+            <h3>Relationships</h3>
+            <p>Balanced online couples counseling offering a calm space to restore trust, de-escalate conflict, and improve day-to-day communication.</p>
+            <ul class="card-list">
+              <li>Couples &amp; Marital Counseling</li>
+              <li>Healthy Communication Skills</li>
+              <li>Infidelity Recovery &amp; Boundaries</li>
+            </ul>
+            <a class="card-cta" href="https://dianna-grantham.clientsecure.me/contact-widget" target="_blank" rel="noopener noreferrer">
+              Inquire About Couples Care &rarr;
+            </a>
+          </article>
+        </div>
+
+        <!-- Clinical Philosophy Editorial Band -->
+        <div class="philosophy-banner reveal">
+          <div class="philosophy-copy">
+            <span class="eyebrow eyebrow-light">Clinical Philosophy</span>
+            <h2>A Person-Centered Approach Built Around You</h2>
+            <p>Therapy is never one-size-fits-all. I combine warm, supportive talk therapy with Cognitive Behavioral Therapy (CBT), Virtual EMDR, and mindfulness-based strategies to help you resolve painful chapters and build practical habits you can rely on long after counseling ends.</p>
+            <div class="tag-row">
+              <span class="tag">Dual-Licensed LCPC &amp; LAC</span>
+              <span class="tag">Cognitive Behavioral Therapy (CBT)</span>
+              <span class="tag">Virtual EMDR</span>
+              <span class="tag">Person-Centered</span>
+            </div>
+          </div>
+          <div class="philosophy-media">
+            <img
+              src="images/about-horizon.webp"
+              alt="Wooden brain puzzle with a final piece ready to fit into place, representing mental clarity and healing"
+              width="700"
+              height="438"
+              loading="lazy"
+            >
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- Common Questions -->
-    <section class="py-32 px-6 bg-white">
-        <div class="max-w-4xl mx-auto">
-             <div class="text-center mb-20">
-                <h2 class="text-4xl font-serif text-stone-900">Common Questions</h2>
-                <div class="h-px w-24 bg-[#6172A8] mx-auto mt-8"></div>
-            </div>
-
-            <div class="space-y-8">
-                <!-- Question Block -->
-                <div class="group border-b border-stone-200 pb-8 hover:border-[#6172A8] transition-colors duration-300 interactable">
-                    <h3 class="text-xl font-serif text-stone-900 mb-4 group-hover:text-[#6172A8] transition-colors">How Can Counseling Help Me?</h3>
-                    <p class="text-stone-500 text-base leading-relaxed font-light pl-4 border-l border-transparent group-hover:border-stone-200 transition-all">
-                        Counseling can help you gain insight into yourself, your goals, and values, develop healthier coping skills, improve relationships, and change negative behavior patterns. The benefits depend on active participation and applying what you learn outside of sessions.
-                    </p>
-                </div>
-
-                <div class="group border-b border-stone-200 pb-8 hover:border-[#6172A8] transition-colors duration-300 interactable">
-                    <h3 class="text-xl font-serif text-stone-900 mb-4 group-hover:text-[#6172A8] transition-colors">Do I Really Need Counseling?</h3>
-                    <p class="text-stone-500 text-base leading-relaxed font-light pl-4 border-l border-transparent group-hover:border-stone-200 transition-all">
-                        Everyone faces challenges. Seeking counseling is a sign of strength and self-awareness. It provides tools, support, and long-lasting strategies to help avoid relapse, manage triggers, and overcome life’s challenges.
-                    </p>
-                </div>
-
-                <div class="group border-b border-stone-200 pb-8 hover:border-[#6172A8] transition-colors duration-300 interactable">
-                    <h3 class="text-xl font-serif text-stone-900 mb-4 group-hover:text-[#6172A8] transition-colors">Why Do People Seek Counseling?</h3>
-                    <p class="text-stone-500 text-base leading-relaxed font-light pl-4 border-l border-transparent group-hover:border-stone-200 transition-all">
-                        Reasons include life transitions (divorce, job changes, loss), addiction or relapse concerns, relationship difficulties, emotional distress, or simply for personal growth and self-understanding.
-                    </p>
-                </div>
-
-                <div class="pb-8 interactable">
-                    <h3 class="text-xl font-serif text-stone-900 mb-4">What Is Counseling Like?</h3>
-                    <p class="text-stone-500 text-base leading-relaxed font-light mb-4">
-                        Sessions typically include discussing current life events, exploring relevant personal history, reviewing progress, and developing practical tools.
-                    </p>
-                    <div class="bg-[#F8F8F7] p-6 border border-stone-200 mt-4 rounded-sm flex items-start gap-4">
-                        <iconify-icon icon="lucide:lock" class="text-[#6172A8] text-xl mt-1"></iconify-icon>
-                        <div>
-                            <h4 class="text-xs font-bold uppercase tracking-widest text-stone-900 mb-2">Confidentiality & Privacy</h4>
-                            <p class="text-sm text-stone-500 font-light">Confidentiality is a cornerstone of counseling. Information is never shared without written consent, except as required by law (e.g., suspected abuse or threats of serious harm).</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <!-- Rates, Finances & Insurance Section -->
+    <section class="section" id="rates" aria-labelledby="rates-heading">
+      <div class="container">
+        <div class="rates-intro-grid reveal">
+          <div>
+            <span class="eyebrow">Clear, Upfront Finances &amp; Coverage</span>
+            <h2 id="rates-heading">Rates &amp; Insurance Accepted</h2>
+            <p class="lead">No guesswork or hidden fees. Review self-pay session pricing, sliding-scale eligibility, Montana Medicaid acceptance, and in-network health plans before you reach out.</p>
+          </div>
+          <div class="rates-sprout-frame">
+            <img
+              src="images/rates-sprout.webp"
+              alt="Fresh green seedlings growing in warm morning sunlight, symbolizing personal renewal and steady progress"
+              width="700"
+              height="438"
+              loading="lazy"
+            >
+          </div>
         </div>
+
+        <!-- 4-Card Rate Grid -->
+        <div class="grid-4 reveal">
+          <article class="rate-card">
+            <span class="rate-step">Step 1 &middot; Getting Started</span>
+            <div class="rate-price">Free</div>
+            <div class="rate-unit">15-Minute Consultation</div>
+            <p>Brief introductory call to ask questions, review insurance or sliding-scale options, and check open telehealth spots.</p>
+          </article>
+
+          <article class="rate-card featured">
+            <span class="rate-step">Individual Telehealth Care</span>
+            <div class="rate-price">$175</div>
+            <div class="rate-unit">Individual Session (50 Min)</div>
+            <p>Standard self-pay rate for addiction recovery, CBT, Virtual EMDR, anxiety, depression, or grief counseling (insured clients pay plan copay/coinsurance).</p>
+          </article>
+
+          <article class="rate-card">
+            <span class="rate-step">Relationship Care</span>
+            <div class="rate-price">$200</div>
+            <div class="rate-unit">Couples Session (50 Min)</div>
+            <p>Balanced online couples and marital counseling focused on communication, trust restoration, infidelity recovery, and healthy boundaries.</p>
+          </article>
+
+          <article class="rate-card">
+            <span class="rate-step">Formal Assessment</span>
+            <div class="rate-price">$350</div>
+            <div class="rate-unit">Clinical Evaluation</div>
+            <p>Comprehensive chemical dependency or gambling evaluation, including written documentation and level-of-care recommendations for personal or court needs.</p>
+          </article>
+        </div>
+
+        <!-- Policies Summary -->
+        <div class="mt-4 reveal">
+          <h3 class="mb-2">Payment Methods, Sliding Scale &amp; Policies</h3>
+          <div class="grid-4">
+            <div class="policy-item">
+              <h3>Payment Methods</h3>
+              <p>American Express, Cash, Check, Discover, Mastercard, and Visa (managed securely through SimplePractice at the time of service).</p>
+            </div>
+            <div class="policy-item">
+              <h3>Sliding Scale</h3>
+              <p>Apply if you may be eligible. Reduced-fee telehealth spots are available on a limited basis&mdash;ask during your free 15-minute consultation.</p>
+            </div>
+            <div class="policy-item">
+              <h3>Good Faith Estimate</h3>
+              <p>Under the No Surprises Act, uninsured or self-pay clients have the right to a written Good Faith Estimate of expected costs prior to care.</p>
+            </div>
+            <div class="policy-item">
+              <h3>24-Hour Cancellation</h3>
+              <p>Please give at least 24 hours&rsquo; notice to reschedule so another client can use that opening. Late cancellations are billed at half the session rate.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Insurance Networks Accepted -->
+        <div class="insurance-panel reveal" id="insurance">
+          <span class="eyebrow">Health Plan Coverage</span>
+          <h3 class="mb-2" style="font-family:var(--font-serif);font-size:1.85rem;">Insurance Networks Accepted</h3>
+
+          <div class="insurance-highlight">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#3d6356" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;margin-top:2px;">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+              <polyline points="22 4 12 14.01 9 11.01"></polyline>
+            </svg>
+            <div>
+              <strong>Montana Medicaid Accepted</strong>
+              <p class="mb-0">Montana Medicaid is welcome for online telehealth counseling and chemical dependency evaluations statewide.</p>
+            </div>
+          </div>
+
+          <div class="insurance-toolbar">
+            <p class="mb-0">In-network with Montana Medicaid and 24+ health plans (please confirm behavioral health telehealth benefits with your carrier before your first visit):</p>
+            <div class="insurance-filter-wrap">
+              <label class="sr-only" for="insurance-search">Search accepted insurance plans</label>
+              <input
+                type="search"
+                id="insurance-search"
+                class="insurance-filter-input"
+                placeholder="Filter plans (e.g., BCBS, Medicaid, Aetna)..."
+                autocomplete="off"
+              >
+            </div>
+          </div>
+
+          <ul class="insurance-grid" id="insurance-list">
+            <li>6 Degrees Network</li>
+            <li>Aetna</li>
+            <li>Allegiance</li>
+            <li>Allegiance Provider Network</li>
+            <li>America&rsquo;s Choice Provider Network (ACPN)</li>
+            <li>BCBS Managed Care</li>
+            <li>BCBS Traditional</li>
+            <li>BHS | Behavioral Health Systems</li>
+            <li>BlueCross and BlueShield</li>
+            <li>City of Billings</li>
+            <li>Community Health Network</li>
+            <li>FEDMED</li>
+            <li>First Health Network</li>
+            <li>HealthNet Federal Services</li>
+            <li>Humana Commercial</li>
+            <li>InterWest Health Network</li>
+            <li>Majoris Health Systems</li>
+            <li>Medicaid</li>
+            <li>Mountain Health Co-op</li>
+            <li>Old Order Amish: Dean Creek</li>
+            <li>PacificSource</li>
+            <li>PacificSource Medicare Advantage</li>
+            <li>Pacific Steel &amp; Recycling</li>
+            <li>TriWest VA</li>
+            <li>Out of Network</li>
+          </ul>
+
+          <div class="insurance-empty" id="insurance-empty" role="status" aria-live="polite">
+            No matching network found in the list above. Out-of-network plans and itemized superbills are also available&mdash;reach out to verify your coverage.
+          </div>
+
+          <p class="small text-muted">Out-of-Network Plans Also Accepted &middot; Itemized superbills available upon request. Please verify telehealth eligibility with your specific plan.</p>
+
+          <div class="btn-group mt-2">
+            <a class="btn btn-primary" href="https://dianna-grantham.clientsecure.me/contact-widget" target="_blank" rel="noopener noreferrer">
+              Ask About Your Coverage
+            </a>
+            <a class="btn btn-secondary" href="contact.html">General Questions &amp; Contact</a>
+          </div>
+        </div>
+
+        <!-- 5-Minute Benefits Call Guide -->
+        <div class="checklist-box reveal">
+          <span class="eyebrow">5-Minute Phone Call Guide</span>
+          <h3 style="font-family:var(--font-serif);font-size:1.65rem;">Quick Questions to Confirm Your Insurance Benefits</h3>
+          <p class="mb-0">Before your first visit, you can call the Member Services number on the back of your insurance card and ask:</p>
+          <ol>
+            <li><strong>Telehealth Coverage:</strong> &ldquo;Do I have outpatient behavioral health telehealth benefits with Dianna Grantham, LCPC, LAC?&rdquo;</li>
+            <li><strong>Deductible &amp; Copay:</strong> &ldquo;What is my remaining annual deductible, and what will my copay or coinsurance be per 50-minute visit?&rdquo;</li>
+            <li><strong>Referrals or Limits:</strong> &ldquo;Do I need prior authorization or a primary care referral, and is there an annual session limit?&rdquo;</li>
+          </ol>
+        </div>
+      </div>
     </section>
 
-    <!-- Rates & Insurance -->
-    <section id="rates" class="py-32 px-6 bg-[#f5f5f4]">
-        <div class="max-w-6xl mx-auto">
-            <div class="grid lg:grid-cols-2 gap-20">
-                
-                <!-- Pricing -->
-                <div>
-                    <span class="text-[#6172A8] text-xs font-bold tracking-[0.2em] uppercase mb-4 block">Investment</span>
-                    <h2 class="text-4xl font-serif text-stone-900 mb-10">Rates & Payment</h2>
-                    
-                    <div class="bg-white shadow-2xl shadow-stone-200/50 p-10 border-t-4 border-stone-900 transform hover:-translate-y-1 transition-transform duration-300">
-                        <div class="flex justify-between items-end border-b border-stone-100 pb-6 mb-6">
-                            <div>
-                                <h4 class="font-serif text-xl text-stone-900">Individual Session</h4>
-                                <span class="text-xs text-stone-400 uppercase tracking-wider font-bold">50 Minutes</span>
-                            </div>
-                            <div class="text-right">
-                                <span class="text-3xl font-serif text-stone-900">$175</span>
-                            </div>
-                        </div>
-                        <div class="flex justify-between items-end pb-2">
-                            <div>
-                                <h4 class="font-serif text-xl text-stone-900">Evaluation</h4>
-                                <span class="text-xs text-stone-400 uppercase tracking-wider font-bold">Chemical Dependency</span>
-                            </div>
-                            <div class="text-right">
-                                <span class="text-3xl font-serif text-stone-900">$350</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="mt-10 space-y-6">
-                        <div>
-                            <h4 class="text-sm font-bold text-stone-900 uppercase tracking-wider mb-4">Payment Methods Accepted</h4>
-                            <div class="flex gap-6 text-stone-500 text-sm font-medium">
-                                <span class="flex items-center gap-2"><iconify-icon icon="lucide:check-circle" class="text-[#6172A8]"></iconify-icon> Cash</span>
-                                <span class="flex items-center gap-2"><iconify-icon icon="lucide:check-circle" class="text-[#6172A8]"></iconify-icon> Check</span>
-                                <span class="flex items-center gap-2"><iconify-icon icon="lucide:check-circle" class="text-[#6172A8]"></iconify-icon> Major Credit Cards</span>
-                            </div>
-                        </div>
-                        <div class="text-xs text-stone-400 leading-relaxed italic border-l-2 border-stone-300 pl-4 py-1">
-                            Reduced-fee services are available on a limited basis. Appointments canceled with less than 24 hours’ notice will be charged half the session fee.
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Insurance -->
-                <div>
-                    <span class="text-[#6172A8] text-xs font-bold tracking-[0.2em] uppercase mb-4 block">Coverage</span>
-                    <h2 class="text-4xl font-serif text-stone-900 mb-10">Insurance Accepted</h2>
-                    <p class="text-stone-600 font-light mb-10 leading-relaxed">Most insurance plans are accepted. I am a preferred provider with many companies, which may reduce your out-of-pocket cost. Please verify benefits directly with your provider.</p>
-                    
-                    <div class="grid grid-cols-2 gap-4">
-                        <div class="p-5 bg-white border border-stone-200 flex items-center gap-3 text-sm text-stone-700 font-medium hover:border-[#6172A8] hover:shadow-lg transition-all duration-300 cursor-default interactable">
-                            <div class="w-1.5 h-1.5 bg-stone-900 rounded-full"></div> Aetna
-                        </div>
-                        <div class="p-5 bg-white border border-stone-200 flex items-center gap-3 text-sm text-stone-700 font-medium hover:border-[#6172A8] hover:shadow-lg transition-all duration-300 cursor-default interactable">
-                            <div class="w-1.5 h-1.5 bg-stone-900 rounded-full"></div> BCBS Montana
-                        </div>
-                        <div class="p-5 bg-white border border-stone-200 flex items-center gap-3 text-sm text-stone-700 font-medium hover:border-[#6172A8] hover:shadow-lg transition-all duration-300 cursor-default interactable">
-                            <div class="w-1.5 h-1.5 bg-stone-900 rounded-full"></div> Cigna
-                        </div>
-                        <div class="p-5 bg-white border border-stone-200 flex items-center gap-3 text-sm text-stone-700 font-medium hover:border-[#6172A8] hover:shadow-lg transition-all duration-300 cursor-default interactable">
-                            <div class="w-1.5 h-1.5 bg-stone-900 rounded-full"></div> Humana
-                        </div>
-                        <div class="p-5 bg-white border border-stone-200 flex items-center gap-3 text-sm text-stone-700 font-medium hover:border-[#6172A8] hover:shadow-lg transition-all duration-300 cursor-default interactable">
-                            <div class="w-1.5 h-1.5 bg-stone-900 rounded-full"></div> Medicaid
-                        </div>
-                        <div class="p-5 bg-white border border-stone-200 flex items-center gap-3 text-sm text-stone-700 font-medium hover:border-[#6172A8] hover:shadow-lg transition-all duration-300 cursor-default interactable">
-                            <div class="w-1.5 h-1.5 bg-stone-900 rounded-full"></div> Pacific Source
-                        </div>
-                        <div class="p-5 bg-white border border-stone-200 flex items-center gap-3 text-sm text-stone-700 font-medium hover:border-[#6172A8] hover:shadow-lg transition-all duration-300 cursor-default interactable">
-                            <div class="w-1.5 h-1.5 bg-stone-900 rounded-full"></div> United
-                        </div>
-                        <div class="p-5 bg-white border border-stone-200 flex items-center gap-3 text-sm text-stone-700 font-medium hover:border-[#6172A8] hover:shadow-lg transition-all duration-300 cursor-default interactable">
-                            <div class="w-1.5 h-1.5 bg-stone-900 rounded-full"></div> TriWest
-                        </div>
-                    </div>
-                </div>
-
-            </div>
+    <!-- Statewide Montana Telehealth Coverage + Availability -->
+    <section class="section section-water" id="coverage" aria-labelledby="coverage-heading">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow eyebrow-centered">Virtual Care Across Montana</span>
+          <h2 id="coverage-heading">Serving Clients Statewide Across Montana</h2>
+          <p class="lead">No winter driving or long rural commutes. Connect privately from anywhere in Montana via encrypted SimplePractice video telehealth. Select any highlighted region on the map or below to explore coverage:</p>
         </div>
+
+        <!-- Interactive Architectural Map of Montana -->
+        <div class="mt-map-shell reveal" data-mt-map>
+          <div class="mt-map-header">
+            <div>
+              <span class="eyebrow mb-0" style="margin-bottom:0.35rem;">Statewide Telehealth Network</span>
+              <h3 class="mt-map-title">Montana Highlighted Service Regions</h3>
+            </div>
+            <div class="mt-map-legend" aria-label="Map legend">
+              <span class="legend-item">
+                <span class="legend-dot legend-dot-hub" aria-hidden="true"></span>
+                Billings Practice Base
+              </span>
+              <span class="legend-item">
+                <span class="legend-dot" aria-hidden="true"></span>
+                Featured Telehealth Regions
+              </span>
+            </div>
+          </div>
+
+          <div class="mt-map-stage">
+            <!-- Geographically Proportioned Architectural SVG Outline of Montana -->
+            <svg
+              class="mt-map-svg"
+              viewBox="0 0 800 460"
+              role="img"
+              aria-labelledby="mt-map-svg-title mt-map-svg-desc"
+            >
+              <title id="mt-map-svg-title">Map of Montana showing statewide telehealth coverage</title>
+              <desc id="mt-map-svg-desc">Outline of Montana highlighting Yellowstone County (Billings), Gallatin County (Bozeman), Missoula County (Missoula), Cascade County (Great Falls), Silver Bow County (Butte), and Dawson County (Glendive).</desc>
+              <defs>
+                <linearGradient id="mt-land-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#f7f7f4"></stop>
+                  <stop offset="100%" stop-color="#e3eceb"></stop>
+                </linearGradient>
+                <radialGradient id="mt-halo" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#9c6c4a" stop-opacity="0.28"></stop>
+                  <stop offset="100%" stop-color="#9c6c4a" stop-opacity="0"></stop>
+                </radialGradient>
+              </defs>
+
+              <!-- Subtle Architectural Grid Backdrop -->
+              <g class="mt-grid-lines" aria-hidden="true">
+                <line x1="0" y1="115" x2="800" y2="115"></line>
+                <line x1="0" y1="230" x2="800" y2="230"></line>
+                <line x1="0" y1="345" x2="800" y2="345"></line>
+                <line x1="200" y1="0" x2="200" y2="460"></line>
+                <line x1="400" y1="0" x2="400" y2="460"></line>
+                <line x1="600" y1="0" x2="600" y2="460"></line>
+              </g>
+
+              <!-- Montana State Silhouette -->
+              <path
+                class="mt-state-shape"
+                d="M 40,30 L 760,30 L 760,375 L 340,375 L 340,404 L 301,418 L 229,430 L 199,401 L 166,315 L 139,306 L 142,237 L 100,202 L 64,164 L 40,118 Z"
+                fill="url(#mt-land-grad)"
+              ></path>
+
+              <!-- Subtle Continental Divide & River Curves -->
+              <path
+                class="mt-geo-line"
+                d="M 185,30 C 205,115 210,185 245,255 C 265,305 250,365 245,425"
+                fill="none"
+                aria-hidden="true"
+              ></path>
+              <path
+                class="mt-geo-river"
+                d="M 335,315 C 395,318 445,314 493,308 C 565,288 645,248 720,193 L 760,155"
+                fill="none"
+                aria-hidden="true"
+              ></path>
+              <path
+                class="mt-geo-river"
+                d="M 295,285 C 310,230 315,190 325,159 C 420,120 560,112 760,138"
+                fill="none"
+                aria-hidden="true"
+              ></path>
+
+              <!-- Telehealth Connection Arcs Radiating Statewide from Billings -->
+              <g class="mt-telehealth-arcs" aria-hidden="true">
+                <path d="M 493,308 Q 416,282 340,316"></path>
+                <path d="M 493,308 Q 370,260 251,289"></path>
+                <path d="M 493,308 Q 325,215 163,214"></path>
+                <path d="M 493,308 Q 425,212 325,159"></path>
+                <path d="M 493,308 Q 615,268 720,193"></path>
+              </g>
+
+              <!-- Soft Regional Highlight Halos -->
+              <g aria-hidden="true">
+                <circle cx="493" cy="308" r="44" fill="url(#mt-halo)"></circle>
+                <circle cx="340" cy="316" r="34" fill="url(#mt-halo)"></circle>
+                <circle cx="163" cy="214" r="34" fill="url(#mt-halo)"></circle>
+                <circle cx="325" cy="159" r="34" fill="url(#mt-halo)"></circle>
+                <circle cx="251" cy="289" r="32" fill="url(#mt-halo)"></circle>
+                <circle cx="720" cy="193" r="36" fill="url(#mt-halo)"></circle>
+              </g>
+
+              <!-- Subtle Geographic Watermark -->
+              <text x="535" y="96" class="mt-watermark" aria-hidden="true">MONTANA · ALL 56 COUNTIES</text>
+            </svg>
+
+            <!-- Accessible Keyboard-Navigable Map Pins Overlaid at Exact Coordinates -->
+            <button
+              type="button"
+              class="mt-pin mt-pin-hub is-active"
+              style="left: 61.625%; top: 66.95%;"
+              data-region="yellowstone"
+              aria-pressed="true"
+              aria-label="Yellowstone County: Billings, Laurel, Lockwood"
+            >
+              <span class="mt-pin-dot" aria-hidden="true"></span>
+              <span class="mt-pin-label">
+                <strong>Yellowstone</strong>
+                <small>Billings</small>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="mt-pin"
+              style="left: 42.5%; top: 68.7%;"
+              data-region="gallatin"
+              aria-pressed="false"
+              aria-label="Gallatin County: Bozeman, Belgrade, Big Sky"
+            >
+              <span class="mt-pin-dot" aria-hidden="true"></span>
+              <span class="mt-pin-label mt-pin-label-bottom">
+                <strong>Gallatin</strong>
+                <small>Bozeman</small>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="mt-pin"
+              style="left: 20.375%; top: 46.52%;"
+              data-region="missoula"
+              aria-pressed="false"
+              aria-label="Missoula County: Missoula, Lolo, Seeley Lake"
+            >
+              <span class="mt-pin-dot" aria-hidden="true"></span>
+              <span class="mt-pin-label mt-pin-label-top">
+                <strong>Missoula</strong>
+                <small>Missoula</small>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="mt-pin"
+              style="left: 40.625%; top: 34.56%;"
+              data-region="cascade"
+              aria-pressed="false"
+              aria-label="Cascade County: Great Falls, Black Eagle"
+            >
+              <span class="mt-pin-dot" aria-hidden="true"></span>
+              <span class="mt-pin-label mt-pin-label-top">
+                <strong>Cascade</strong>
+                <small>Great Falls</small>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="mt-pin"
+              style="left: 31.375%; top: 62.82%;"
+              data-region="silver-bow"
+              aria-pressed="false"
+              aria-label="Silver Bow County: Butte, Walkerville"
+            >
+              <span class="mt-pin-dot" aria-hidden="true"></span>
+              <span class="mt-pin-label mt-pin-label-left">
+                <strong>Silver Bow</strong>
+                <small>Butte</small>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="mt-pin"
+              style="left: 90%; top: 41.95%;"
+              data-region="dawson"
+              aria-pressed="false"
+              aria-label="Dawson County: Glendive, Richey and Rural Montana"
+            >
+              <span class="mt-pin-dot" aria-hidden="true"></span>
+              <span class="mt-pin-label mt-pin-label-left">
+                <strong>Dawson</strong>
+                <small>Glendive</small>
+              </span>
+            </button>
+          </div>
+
+          <!-- Accessible Dynamic Region Detail Bar -->
+          <div class="mt-map-detail" id="mt-map-detail" role="region" aria-live="polite" aria-label="Selected Montana region details">
+            <div>
+              <span class="detail-item-label" data-region-label>Selected Region &middot; Practice Base</span>
+              <strong class="mt-detail-county" data-region-county>Yellowstone County</strong>
+              <span class="mt-detail-cities" data-region-cities>Billings, Laurel, Lockwood &mdash; Full HIPAA-compliant video telehealth &amp; evaluations.</span>
+            </div>
+            <a
+              class="btn btn-primary"
+              href="https://dianna-grantham.clientsecure.me/contact-widget"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Check Telehealth Openings
+            </a>
+          </div>
+        </div>
+
+        <!-- Architectural Interactive County Cards (Synced with Montana Map) -->
+        <div class="county-grid reveal" role="group" aria-label="Highlighted Montana counties">
+          <button type="button" class="county-card is-active" data-region-card="yellowstone" aria-pressed="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <strong>Yellowstone County</strong>
+            <span>Billings, Laurel, Lockwood</span>
+          </button>
+          <button type="button" class="county-card" data-region-card="gallatin" aria-pressed="false">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <path d="M3 18l6-10 4 6 3-4 5 8H3z"></path>
+            </svg>
+            <strong>Gallatin County</strong>
+            <span>Bozeman, Belgrade, Big Sky</span>
+          </button>
+          <button type="button" class="county-card" data-region-card="missoula" aria-pressed="false">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <path d="M12 2L4 14h6l-3 8h10l-3-8h6L12 2z"></path>
+            </svg>
+            <strong>Missoula County</strong>
+            <span>Missoula, Lolo, Seeley Lake</span>
+          </button>
+          <button type="button" class="county-card" data-region-card="cascade" aria-pressed="false">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <path d="M2 12c2-3 4-3 6 0s4 3 6 0 4-3 6 0"></path>
+              <path d="M2 17c2-3 4-3 6 0s4 3 6 0 4-3 6 0"></path>
+            </svg>
+            <strong>Cascade County</strong>
+            <span>Great Falls, Black Eagle</span>
+          </button>
+          <button type="button" class="county-card" data-region-card="silver-bow" aria-pressed="false">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M12 7v5l3 3"></path>
+            </svg>
+            <strong>Silver Bow County</strong>
+            <span>Butte, Walkerville</span>
+          </button>
+          <button type="button" class="county-card" data-region-card="dawson" aria-pressed="false">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="14" rx="2"></rect>
+              <line x1="8" y1="21" x2="16" y2="21"></line>
+              <line x1="12" y1="18" x2="12" y2="21"></line>
+            </svg>
+            <strong>Dawson County</strong>
+            <span>Glendive, Richey &amp; Rural MT</span>
+          </button>
+        </div>
+        <p class="text-center small text-muted mt-2 reveal">Licensed across the entire State of Montana, welcoming rural communities and all 56 counties.</p>
+
+        <!-- Appointment Availability Box -->
+        <div class="availability-card reveal">
+          <span class="eyebrow">Flexible Telehealth Schedule</span>
+          <h2>Appointment Availability</h2>
+          <p class="lead">Hours vary &mdash; reach out to check open telehealth spots. Appointments are scheduled flexibly to fit around work, school, and family life.</p>
+
+          <div class="detail-list">
+            <div>
+              <span class="detail-item-label">Availability</span>
+              <span class="detail-item-value">Hours Vary &middot; Reach Out for Spots</span>
+            </div>
+            <div>
+              <span class="detail-item-label">Session Format</span>
+              <span class="detail-item-value">HIPAA Video Telehealth (Montana)</span>
+            </div>
+            <div>
+              <span class="detail-item-label">Phone</span>
+              <span class="detail-item-value">
+                (406) 927-6119
+                <button type="button" class="btn-copy" data-copy-text="(406) 927-6119" aria-label="Copy phone number (406) 927-6119">Copy</button>
+              </span>
+            </div>
+            <div>
+              <span class="detail-item-label">Mailing Address</span>
+              <span class="detail-item-value">P.O. Box 30864, Billings, MT 59107</span>
+            </div>
+          </div>
+
+          <div class="btn-group">
+            <a class="btn btn-primary" href="https://dianna-grantham.clientsecure.me/contact-widget" target="_blank" rel="noopener noreferrer">
+              Check Open Spots (HIPAA Secure)
+            </a>
+            <a class="btn btn-secondary" href="https://dianna-grantham.clientsecure.me/" target="_blank" rel="noopener noreferrer">
+              Existing Client? Sign into Portal
+            </a>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- About Me Detailed -->
-    <section id="about" class="py-32 px-6 bg-white border-b border-stone-200">
-        <div class="max-w-6xl mx-auto">
-            <div class="flex flex-col md:flex-row gap-16 items-center">
-                <div class="flex-1 space-y-8">
-                    <h2 class="text-4xl font-serif text-stone-900">About Me</h2>
-                    <div class="prose prose-stone text-stone-600 font-light leading-relaxed">
-                        <p>
-                            I am a dually licensed LCPC and LAC with over 40 years of counseling experience in the Billings, Montana community. I specialize in addiction, mental health, trauma, grief, and couples counseling.
-                        </p>
-                        <p>
-                            I believe in walking alongside clients, helping them build on their strengths, gain insight, and create meaningful change. I offer online telehealth appointments only, allowing you to access support from the comfort of your own home.
-                        </p>
-                        <p>
-                            I utilize various therapies depending upon the client's needs, including Talk Therapy, Cognitive Behavioral Therapy (CBT), and I am trained in Eye Movement Desensitization and Reprocessing (EMDR).
-                        </p>
-                    </div>
-                    <div class="mt-8 pt-8 border-t border-stone-100 grid grid-cols-2 gap-8">
-                        <div>
-                            <h4 class="text-xs font-bold uppercase tracking-widest text-stone-900 mb-2">Education</h4>
-                            <p class="text-sm text-stone-500">M.S. Rehabilitation & Mental Health<br>MSU-Billings</p>
-                        </div>
-                        <div>
-                            <h4 class="text-xs font-bold uppercase tracking-widest text-stone-900 mb-2">Licenses</h4>
-                            <p class="text-sm text-stone-500">LCPC #25244<br>LAC #1400</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="md:w-1/3 relative group">
-                    <div class="absolute -inset-4 border border-stone-200 group-hover:border-[#6172A8] transition-colors duration-500"></div>
-                    <img src="https://cdcssl.ibsrv.net/ibimg/smb/300x249_80/webmgr/1b/q/n/naadac-photo.jpg.webp?65f81725c248c4e1f2f46486ccda2874" alt="Dianna Grantham" class="w-full grayscale hover:grayscale-0 transition-all duration-700 shadow-xl relative z-10">
-                    <div class="mt-6 bg-stone-50 p-6 border-l-2 border-[#6172A8] relative z-10">
-                        <p class="text-xs text-stone-500 italic font-serif">"I enjoy being a wife, mother, and nana. I love to fish the mountain lakes and streams of Montana!"</p>
-                    </div>
-                </div>
-            </div>
+    <!-- Common Questions (AEO/GEO FAQ Dropdowns) -->
+    <section class="section section-white" id="faq" aria-labelledby="faq-heading">
+      <div class="container-narrow">
+        <div class="section-header centered reveal">
+          <span class="eyebrow eyebrow-centered">Straightforward Answers</span>
+          <h2 id="faq-heading">Common Questions</h2>
         </div>
+
+        <div class="faq-list reveal">
+          <details class="faq-item" open>
+            <summary>
+              <span>How Can Telehealth Counseling Help Me?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>Counseling helps you clarify your goals and values, develop healthier coping strategies, strengthen relationships, and shift long-standing behavior patterns. Because sessions are conducted via secure video telehealth, you receive the same clinical depth from the comfort and privacy of your home anywhere in Montana.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>How Do I Schedule an Appointment or Free 15-Minute Consultation?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>You can request a free 15-minute consultation or check open telehealth spots directly through <a href="https://dianna-grantham.clientsecure.me/contact-widget" target="_blank" rel="noopener noreferrer">SimplePractice&rsquo;s HIPAA-compliant contact form</a>, or call (406) 927-6119. Appointment hours vary, and Dianna will work with you to find a convenient time.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>What Happens During a Chemical Dependency or Gambling Evaluation?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>Evaluations ($350) are respectful, objective clinical assessments conducted privately over secure video telehealth. You&rsquo;ll complete a structured conversation and screening tools, after which Dianna provides prompt written documentation and clear level-of-care recommendations for personal clarity, family peace of mind, or court and DUI requirements.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Do You Accept Montana Medicaid and Health Insurance?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>Yes. Montana Medicaid is accepted for telehealth counseling and chemical dependency evaluations statewide. Dianna is also in-network with 24+ health plans including BlueCross and BlueShield, Aetna, Allegiance, City of Billings, Community Health Network, FEDMED, First Health Network, HealthNet Federal Services, Humana Commercial, Mountain Health Co-op, PacificSource, TriWest VA, and more. <a href="#insurance">Review the full insurance list above</a>.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>How Is My Privacy Protected When Reaching Out Online?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>For confidential scheduling, clinical questions, or anything involving your health, please use <a href="https://dianna-grantham.clientsecure.me/contact-widget" target="_blank" rel="noopener noreferrer">SimplePractice&rsquo;s encrypted HIPAA portal</a>. For simple, non-clinical questions, a basic general inquiry form is also available on the <a href="contact.html">Contact page</a>&mdash;please never submit Protected Health Information (PHI) on any standard web form.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Confidentiality &amp; HIPAA Privacy</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>Confidentiality is the cornerstone of counseling. Your information is never shared without your explicit written consent, except as required by law (such as suspected abuse or imminent threat of serious harm). Read full details in our <a href="privacy-policy.html">Privacy &amp; HIPAA Policy</a>.</p>
+            </div>
+          </details>
+        </div>
+      </div>
     </section>
 
-    <!-- Hot Topics / Resources (New Horizontal Scroll Layout) -->
-    <section id="topics" class="py-32 px-6 bg-[#f0f4f8] border-t border-stone-200">
-        <div class="max-w-7xl mx-auto">
-            <div class="text-center mb-20 max-w-3xl mx-auto text-reveal-wrapper">
-                <span class="text-[#6172A8] text-xs font-bold tracking-[0.2em] uppercase mb-4 block text-reveal">Resources</span>
-                <h2 class="text-4xl md:text-5xl font-serif text-stone-900 mb-6 text-reveal">Hot Topics</h2>
-                <p class="text-stone-500 font-light text-lg text-reveal">Check out these recent articles from Psychology Today. Swipe to explore topics that will keep you informed and engaged.</p>
+    <!-- About Dianna Preview -->
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="split split-narrow-media reveal">
+          <div class="portrait-card">
+            <img
+              src="images/dianna-portrait.webp"
+              alt="Dianna Grantham, LCPC, LAC, licensed Montana telehealth counselor and addiction specialist"
+              width="320"
+              height="376"
+              loading="lazy"
+            >
+            <div class="portrait-meta">
+              <strong>Dianna Grantham, LCPC, LAC</strong>
+              <span>Billings, Montana &middot; Serving Statewide</span>
             </div>
+            <a
+              class="pt-badge-link"
+              href="https://www.psychologytoday.com/us/therapists/dianna-grantham-billings-mt/246520"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Verified by Psychology Today — view Dianna Grantham's verified therapist profile (opens in new tab)"
+            >
+              <img
+                src="images/psychology-today-logo.webp"
+                alt="Verified by Psychology Today badge for Dianna Grantham, LCPC, LAC"
+                width="260"
+                height="66"
+                loading="lazy"
+              >
+            </a>
+          </div>
 
-            <!-- Horizontal Scroll Container -->
-            <div class="flex overflow-x-auto gap-8 pb-12 -mx-6 px-6 snap-x snap-mandatory no-scrollbar cursor-grab active:cursor-grabbing">
-                <!-- Article Card 1 -->
-                <a href="https://www.psychologytoday.com/us/blog/when-disaster-strikes-inside-disaster-psychology/201811/immunize-yourself-against-anxiety-and" target="_blank" class="min-w-[320px] md:min-w-[380px] snap-center group bg-white p-10 border border-stone-200 hover:border-[#6172A8] transition-all duration-500 hover:shadow-2xl hover:-translate-y-2 flex flex-col relative overflow-hidden rounded-sm interactable">
-                    <div class="absolute top-6 right-6 w-10 h-10 bg-[#f0f4f8] rounded-full group-hover:bg-[#6172A8] group-hover:text-white transition-all duration-300 transform group-hover:scale-110 group-hover:rotate-45 flex items-center justify-center">
-                        <iconify-icon icon="lucide:arrow-up-right" class="text-stone-400 group-hover:text-white text-lg"></iconify-icon>
-                    </div>
-                    <span class="text-[10px] font-bold tracking-widest uppercase text-[#6172A8] mb-4 block">Anxiety</span>
-                    <h3 class="font-serif text-2xl text-stone-900 mb-4 group-hover:text-[#6172A8] transition-colors leading-tight">Immunize Yourself Against Anxiety & Stress</h3>
-                    <p class="text-stone-500 text-sm font-light leading-relaxed mb-8 flex-grow">Hard to believe? Findings from neuroscience suggest it’s possible!!</p>
-                    <div class="mt-auto border-t border-stone-100 pt-4 flex justify-between items-center text-xs text-stone-400 font-medium uppercase tracking-wide">
-                        <span>Read Article</span>
-                        <span class="group-hover:translate-x-1 transition-transform">→</span>
-                    </div>
-                </a>
+          <div>
+            <span class="eyebrow">Over 40 Years Serving Billings &amp; Montana</span>
+            <h2 id="about-heading">About Dianna Grantham, LCPC, LAC</h2>
+            <p>For more than four decades, Dianna Grantham has walked alongside individuals, couples, and families throughout the Billings community and across Montana. Her career spans bereavement support, domestic assault education, correctional system counseling, and private clinical practice&mdash;giving her deep empathy for people from every walk of life.</p>
+            <p>As a dual-licensed <strong>Licensed Clinical Professional Counselor (LCPC)</strong> and <strong>Licensed Addiction Counselor (LAC)</strong>, Dianna brings calm perspective, clinical rigor, and warmth to every telehealth visit so you can leave therapy with real-world confidence and tools that last.</p>
 
-                <!-- Article Card 2 -->
-                <a href="https://www.psychologytoday.com/us/blog/dont-delay/201811/how-sleep-and-self-control-relate-wasting-time-work" target="_blank" class="min-w-[320px] md:min-w-[380px] snap-center group bg-white p-10 border border-stone-200 hover:border-[#6172A8] transition-all duration-500 hover:shadow-2xl hover:-translate-y-2 flex flex-col relative overflow-hidden rounded-sm interactable">
-                    <div class="absolute top-6 right-6 w-10 h-10 bg-[#f0f4f8] rounded-full group-hover:bg-[#6172A8] group-hover:text-white transition-all duration-300 transform group-hover:scale-110 group-hover:rotate-45 flex items-center justify-center">
-                        <iconify-icon icon="lucide:arrow-up-right" class="text-stone-400 group-hover:text-white text-lg"></iconify-icon>
-                    </div>
-                    <span class="text-[10px] font-bold tracking-widest uppercase text-[#6172A8] mb-4 block">Self-Control</span>
-                    <h3 class="font-serif text-2xl text-stone-900 mb-4 group-hover:text-[#6172A8] transition-colors leading-tight">How Sleep Relates to Wasting Time</h3>
-                    <p class="text-stone-500 text-sm font-light leading-relaxed mb-8 flex-grow">Not sleeping well? Low on self-control? This research speaks to you.</p>
-                    <div class="mt-auto border-t border-stone-100 pt-4 flex justify-between items-center text-xs text-stone-400 font-medium uppercase tracking-wide">
-                        <span>Read Article</span>
-                        <span class="group-hover:translate-x-1 transition-transform">→</span>
-                    </div>
-                </a>
-
-                <!-- Article Card 3 -->
-                <a href="https://www.psychologytoday.com/us/blog/the-squeaky-wheel/201811/why-some-people-can-never-admit-they-re-wrong" target="_blank" class="min-w-[320px] md:min-w-[380px] snap-center group bg-white p-10 border border-stone-200 hover:border-[#6172A8] transition-all duration-500 hover:shadow-2xl hover:-translate-y-2 flex flex-col relative overflow-hidden rounded-sm interactable">
-                    <div class="absolute top-6 right-6 w-10 h-10 bg-[#f0f4f8] rounded-full group-hover:bg-[#6172A8] group-hover:text-white transition-all duration-300 transform group-hover:scale-110 group-hover:rotate-45 flex items-center justify-center">
-                        <iconify-icon icon="lucide:arrow-up-right" class="text-stone-400 group-hover:text-white text-lg"></iconify-icon>
-                    </div>
-                    <span class="text-[10px] font-bold tracking-widest uppercase text-[#6172A8] mb-4 block">Behavior</span>
-                    <h3 class="font-serif text-2xl text-stone-900 mb-4 group-hover:text-[#6172A8] transition-colors leading-tight">Why Some People Can Never Admit They’re Wrong</h3>
-                    <p class="text-stone-500 text-sm font-light leading-relaxed mb-8 flex-grow">Psychological rigidity is not a sign of strength. Learn why.</p>
-                    <div class="mt-auto border-t border-stone-100 pt-4 flex justify-between items-center text-xs text-stone-400 font-medium uppercase tracking-wide">
-                        <span>Read Article</span>
-                        <span class="group-hover:translate-x-1 transition-transform">→</span>
-                    </div>
-                </a>
-
-                <!-- Article Card 4 -->
-                <a href="https://www.psychologytoday.com/us/blog/brainstorm/201811/rising-temperatures-could-worsen-mental-health" target="_blank" class="min-w-[320px] md:min-w-[380px] snap-center group bg-white p-10 border border-stone-200 hover:border-[#6172A8] transition-all duration-500 hover:shadow-2xl hover:-translate-y-2 flex flex-col relative overflow-hidden rounded-sm interactable">
-                    <div class="absolute top-6 right-6 w-10 h-10 bg-[#f0f4f8] rounded-full group-hover:bg-[#6172A8] group-hover:text-white transition-all duration-300 transform group-hover:scale-110 group-hover:rotate-45 flex items-center justify-center">
-                        <iconify-icon icon="lucide:arrow-up-right" class="text-stone-400 group-hover:text-white text-lg"></iconify-icon>
-                    </div>
-                    <span class="text-[10px] font-bold tracking-widest uppercase text-[#6172A8] mb-4 block">Environment</span>
-                    <h3 class="font-serif text-2xl text-stone-900 mb-4 group-hover:text-[#6172A8] transition-colors leading-tight">Rising Temperatures Could Worsen Mental Health</h3>
-                    <p class="text-stone-500 text-sm font-light leading-relaxed mb-8 flex-grow">A large study highlights the psychological risks of climate change.</p>
-                    <div class="mt-auto border-t border-stone-100 pt-4 flex justify-between items-center text-xs text-stone-400 font-medium uppercase tracking-wide">
-                        <span>Read Article</span>
-                        <span class="group-hover:translate-x-1 transition-transform">→</span>
-                    </div>
-                </a>
-
-                <!-- Article Card 5 -->
-                <a href="https://www.psychologytoday.com/us/blog/close-encounters/201810/what-happens-when-in-person-socializing-meets-smartphones" target="_blank" class="min-w-[320px] md:min-w-[380px] snap-center group bg-white p-10 border border-stone-200 hover:border-[#6172A8] transition-all duration-500 hover:shadow-2xl hover:-translate-y-2 flex flex-col relative overflow-hidden rounded-sm interactable">
-                    <div class="absolute top-6 right-6 w-10 h-10 bg-[#f0f4f8] rounded-full group-hover:bg-[#6172A8] group-hover:text-white transition-all duration-300 transform group-hover:scale-110 group-hover:rotate-45 flex items-center justify-center">
-                        <iconify-icon icon="lucide:arrow-up-right" class="text-stone-400 group-hover:text-white text-lg"></iconify-icon>
-                    </div>
-                    <span class="text-[10px] font-bold tracking-widest uppercase text-[#6172A8] mb-4 block">Connection</span>
-                    <h3 class="font-serif text-2xl text-stone-900 mb-4 group-hover:text-[#6172A8] transition-colors leading-tight">In-Person Socializing Meets Smartphones</h3>
-                    <p class="text-stone-500 text-sm font-light leading-relaxed mb-8 flex-grow">Research examines how social multi-tasking affects mood and connection.</p>
-                    <div class="mt-auto border-t border-stone-100 pt-4 flex justify-between items-center text-xs text-stone-400 font-medium uppercase tracking-wide">
-                        <span>Read Article</span>
-                        <span class="group-hover:translate-x-1 transition-transform">→</span>
-                    </div>
-                </a>
-
-                <!-- Article Card 6 -->
-                <a href="https://www.psychologytoday.com/us/blog/lifetime-connections/201810/relapse-triggers-what-you-need-avoid" target="_blank" class="min-w-[320px] md:min-w-[380px] snap-center group bg-white p-10 border border-stone-200 hover:border-[#6172A8] transition-all duration-500 hover:shadow-2xl hover:-translate-y-2 flex flex-col relative overflow-hidden rounded-sm interactable">
-                    <div class="absolute top-6 right-6 w-10 h-10 bg-[#f0f4f8] rounded-full group-hover:bg-[#6172A8] group-hover:text-white transition-all duration-300 transform group-hover:scale-110 group-hover:rotate-45 flex items-center justify-center">
-                        <iconify-icon icon="lucide:arrow-up-right" class="text-stone-400 group-hover:text-white text-lg"></iconify-icon>
-                    </div>
-                    <span class="text-[10px] font-bold tracking-widest uppercase text-[#6172A8] mb-4 block">Addiction</span>
-                    <h3 class="font-serif text-2xl text-stone-900 mb-4 group-hover:text-[#6172A8] transition-colors leading-tight">Relapse Triggers: What You Need to Avoid</h3>
-                    <p class="text-stone-500 text-sm font-light leading-relaxed mb-8 flex-grow">Drinking to celebrate or drinking to forget??</p>
-                    <div class="mt-auto border-t border-stone-100 pt-4 flex justify-between items-center text-xs text-stone-400 font-medium uppercase tracking-wide">
-                        <span>Read Article</span>
-                        <span class="group-hover:translate-x-1 transition-transform">→</span>
-                    </div>
-                </a>
-
-                <!-- Article Card 7 -->
-                <a href="https://www.psychologytoday.com/us/blog/the-moment-youth/201811/is-too-much-screen-time-affecting-your-child-s-health" target="_blank" class="min-w-[320px] md:min-w-[380px] snap-center group bg-white p-10 border border-stone-200 hover:border-[#6172A8] transition-all duration-500 hover:shadow-2xl hover:-translate-y-2 flex flex-col relative overflow-hidden rounded-sm interactable">
-                    <div class="absolute top-6 right-6 w-10 h-10 bg-[#f0f4f8] rounded-full group-hover:bg-[#6172A8] group-hover:text-white transition-all duration-300 transform group-hover:scale-110 group-hover:rotate-45 flex items-center justify-center">
-                        <iconify-icon icon="lucide:arrow-up-right" class="text-stone-400 group-hover:text-white text-lg"></iconify-icon>
-                    </div>
-                    <span class="text-[10px] font-bold tracking-widest uppercase text-[#6172A8] mb-4 block">Health</span>
-                    <h3 class="font-serif text-2xl text-stone-900 mb-4 group-hover:text-[#6172A8] transition-colors leading-tight">Too Much Screen Time?</h3>
-                    <p class="text-stone-500 text-sm font-light leading-relaxed mb-8 flex-grow">New research links digital media usage with lower mental health outcomes.</p>
-                    <div class="mt-auto border-t border-stone-100 pt-4 flex justify-between items-center text-xs text-stone-400 font-medium uppercase tracking-wide">
-                        <span>Read Article</span>
-                        <span class="group-hover:translate-x-1 transition-transform">→</span>
-                    </div>
-                </a>
+            <div class="btn-group mt-2">
+              <a class="btn btn-primary" href="about.html">Read Dianna&rsquo;s Full Story</a>
+              <a class="btn btn-secondary" href="https://dianna-grantham.clientsecure.me/contact-widget" target="_blank" rel="noopener noreferrer">
+                Request Free 15-Min Consult
+              </a>
             </div>
-
-            <div class="mt-16 text-center text-reveal-wrapper">
-                <p class="text-stone-400 text-sm font-light text-reveal">Content provided by <a href="https://www.psychologytoday.com" target="_blank" class="text-[#6172A8] hover:underline interactable">Psychology Today</a>. Visit the <a href="https://www.psychologytoday.com/basics" target="_blank" class="text-[#6172A8] hover:underline interactable">Topics Stream</a> for more.</p>
-            </div>
+          </div>
         </div>
+      </div>
     </section>
 
-    <!-- Contact & Map -->
-    <section id="contact" class="bg-stone-900 text-stone-400 py-32 px-6 relative overflow-hidden">
-        <div class="max-w-7xl mx-auto relative z-10">
-            <div class="grid lg:grid-cols-2 gap-20">
-                <!-- Contact Info -->
-                <div>
-                    <span class="text-[#6172A8] text-xs font-bold tracking-[0.2em] uppercase mb-4 block">Get in Touch</span>
-                    <h2 class="text-5xl font-serif text-white mb-10">Start Your Journey</h2>
-                    <p class="font-light mb-12 max-w-md text-lg leading-relaxed">My hours are flexible and by appointment. I am available after normal business hours for your convenience.</p>
-                    
-                    <div class="grid sm:grid-cols-2 gap-16 mb-12">
-                        <div>
-                            <h4 class="text-white font-serif text-xl mb-6">Contact Info</h4>
-                            <div class="space-y-4 text-sm font-light">
-                                <p class="flex items-start gap-4"><iconify-icon icon="lucide:map-pin" class="mt-1 text-[#6172A8]"></iconify-icon> <span>2475 Village Lane Suite 101<br>Billings, MT 59102</span></p>
-                                <p class="flex items-center gap-4"><iconify-icon icon="lucide:phone" class="text-[#6172A8]"></iconify-icon> <a href="tel:4069276119" class="hover:text-white transition underline decoration-stone-700 underline-offset-4 interactable">(406) 927-6119</a></p>
-                                <p class="flex items-center gap-4"><iconify-icon icon="lucide:printer" class="text-[#6172A8]"></iconify-icon> (406) 248-6252</p>
-                            </div>
-                        </div>
-                        <div>
-                            <h4 class="text-white font-serif text-xl mb-6">Office Hours</h4>
-                            <ul class="space-y-3 text-sm font-light">
-                                <li class="flex justify-between border-b border-stone-800 pb-2"><span>Mon - Thu</span> <span class="text-white font-medium">10am - 7pm</span></li>
-                                <li class="flex justify-between border-b border-stone-800 pb-2"><span>Fri - Sun</span> <span class="text-stone-600">Closed</span></li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Map & Form Container -->
-                <div class="space-y-12">
-                    <!-- Map -->
-                    <div class="bg-stone-800 p-2 rounded-sm shadow-2xl relative group">
-                        <div class="absolute inset-0 bg-[#6172A8] opacity-0 group-hover:opacity-10 transition-opacity pointer-events-none z-10"></div>
-                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2781.8469081763315!2d-108.55455909999999!3d45.794294699999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x53487c9d398c7b27%3A0x426ef31e65c2c477!2s2475%20Village%20Ln%2C%20Billings%2C%20MT%2059102!5e0!3m2!1sen!2sus!4v1765937508213!5m2!1sen!2sus" width="100%" height="300" style="border:0; opacity: 0.7; filter: grayscale(100%) invert(10%);" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="hover:filter-none hover:opacity-100 transition-all duration-500"></iframe>
-                    </div>
-
-                    <!-- Contact Form Wrapper -->
-                    <div class="bg-stone-800 p-10 rounded-sm shadow-2xl border-t border-stone-700">
-                        <h3 class="text-2xl font-serif text-white mb-8">Contact Me Today</h3>
-                        <form class="space-y-6">
-                            <div class="grid md:grid-cols-2 gap-6">
-                                <div>
-                                    <label class="block text-xs uppercase tracking-widest text-stone-500 mb-2 font-bold">Name *</label>
-                                    <input type="text" class="w-full bg-stone-900 border border-stone-700 p-4 text-white focus:outline-none focus:border-[#6172A8] focus:bg-stone-900/50 transition-colors placeholder-stone-700 interactable">
-                                </div>
-                                <div>
-                                    <label class="block text-xs uppercase tracking-widest text-stone-500 mb-2 font-bold">Email *</label>
-                                    <input type="email" class="w-full bg-stone-900 border border-stone-700 p-4 text-white focus:outline-none focus:border-[#6172A8] focus:bg-stone-900/50 transition-colors placeholder-stone-700 interactable">
-                                </div>
-                            </div>
-                            <div>
-                                <label class="block text-xs uppercase tracking-widest text-stone-500 mb-2 font-bold">Message</label>
-                                <textarea rows="4" class="w-full bg-stone-900 border border-stone-700 p-4 text-white focus:outline-none focus:border-[#6172A8] focus:bg-stone-900/50 transition-colors placeholder-stone-700 interactable"></textarea>
-                            </div>
-                            <button type="button" class="btn-magnetic w-full bg-[#6172A8] text-white py-4 text-xs font-bold uppercase tracking-widest hover:bg-[#4a5885] transition-all shadow-lg hover:shadow-[#6172A8]/20 interactable">Send Message</button>
-                        </form>
-                    </div>
-                </div>
-            </div>
+    <!-- Closing Architectural CTA Band -->
+    <section class="cta-band" aria-labelledby="cta-heading">
+      <div class="container reveal">
+        <span class="eyebrow eyebrow-centered">Ready When You Are</span>
+        <h2 id="cta-heading">Take the First Calm Step Toward Support</h2>
+        <p class="lead">Reach out through SimplePractice&rsquo;s encrypted HIPAA form to request a free 15-minute consultation or check open telehealth spots across Montana.</p>
+        <div class="btn-group btn-group-center">
+          <a class="btn btn-primary" href="https://dianna-grantham.clientsecure.me/contact-widget" target="_blank" rel="noopener noreferrer">
+            Request Free 15-Min Consultation
+          </a>
+          <a class="btn btn-secondary" href="contact.html">Contact Today</a>
         </div>
+      </div>
     </section>
+  </main>
 
-    <!-- Footer -->
-    <footer class="bg-stone-950 text-stone-500 py-12 px-6 border-t border-stone-900">
-        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6 text-xs tracking-wider uppercase font-medium">
-            <p>&copy; 2025 Dianna Grantham, PC. All Rights Reserved.</p>
-            <div class="flex gap-8">
-                <a href="#" class="hover:text-white transition-colors relative hover-line interactable">Privacy Policy</a>
-                <a href="#" class="hover:text-white transition-colors relative hover-line interactable">Terms of Service</a>
-            </div>
-            <div class="flex items-center gap-4 opacity-50 hover:opacity-100 transition-opacity">
-                <span class="text-[10px]">Verified By</span>
-                <img src="https://cdcssl.ibsrv.net/ibimg/smb/200x65_80/webmgr/1b/q/n/psychology_today.png.webp?7f2ff3c4fdacd0b2bbd7897791ae4aed" alt="Psychology Today" class="h-6 grayscale">
-            </div>
+  <!-- Architectural Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-name">Dianna Grantham</div>
+          <div class="footer-brand-sub">LCPC, LAC &middot; Montana Telehealth</div>
+          <p class="footer-meta-text">
+            100% private, HIPAA-compliant video telehealth counseling and evaluations for teens, adults, and couples statewide across Montana.
+          </p>
         </div>
-    </footer>
-<script src="script.js"></script>
+
+        <div>
+          <h2 class="footer-heading">Explore</h2>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#services">Services &amp; Specialties</a></li>
+            <li><a href="#rates">Rates &amp; Insurance</a></li>
+            <li><a href="about.html">About Dianna</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="privacy-policy.html">Privacy &amp; HIPAA Policy</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Practice Details</h2>
+          <p class="footer-meta-text">
+            <strong>Availability:</strong> Hours vary &mdash; reach out for spots<br>
+            <strong>Phone:</strong> (406) 927-6119
+            <button type="button" class="btn-copy btn-copy-dark" data-copy-text="(406) 927-6119" aria-label="Copy phone number (406) 927-6119">Copy</button><br>
+            <strong>Mailing Address:</strong><br>
+            P.O. Box 30864<br>
+            Billings, MT 59107
+          </p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Client Access</h2>
+          <div class="footer-actions">
+            <a class="btn btn-light" href="https://dianna-grantham.clientsecure.me/contact-widget" target="_blank" rel="noopener noreferrer">
+              HIPAA Secure Contact
+            </a>
+            <a class="btn btn-outline-light" href="https://dianna-grantham.clientsecure.me/" target="_blank" rel="noopener noreferrer">
+              Sign into Portal
+            </a>
+          </div>
+          <p class="footer-meta-text mt-1">
+            <a href="https://www.psychologytoday.com/us/therapists/dianna-grantham-billings-mt/246520" target="_blank" rel="noopener noreferrer" style="color:#e7d4c0;">
+              Verified on Psychology Today &rarr;
+            </a>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Dianna Grantham, LCPC, LAC. All rights reserved.</span>
+        <span>
+          <a href="privacy-policy.html">Privacy &amp; HIPAA Policy</a> &middot;
+          If you are experiencing an emergency, call or text 988 or dial 911.
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
 </body>
 </html>
